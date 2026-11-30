@@ -1,0 +1,3 @@
+import fs from 'node:fs/promises';
+// Local review only. Rebuilding removes this page before packaging.
+await fs.writeFile('dist-continuity/__responsive-qa.html',`<!doctype html><html lang="en"><meta charset="utf-8"><title>Responsive review</title><style>body{margin:20px;background:#ddd;font:16px sans-serif}iframe{width:390px;height:844px;border:0;background:white}</style><h1>Mobile review</h1><iframe title="Mobile site preview" src="/"></iframe><script>const query=new URLSearchParams(location.search);const route=query.get('route')||'/';const frame=document.querySelector('iframe');if(route.startsWith('/')&&!route.startsWith('//'))frame.src=route;frame.style.width=(query.get('width')==='320'?320:390)+'px';</script></html>`);

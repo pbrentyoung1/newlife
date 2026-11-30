@@ -1,0 +1,17 @@
+{
+  "churchCenter": "https://new-life-spring.churchcenter.com",
+  "calendar": "https://new-life-spring.churchcenter.com/calendar",
+  "announcements": "https://new-life-spring.churchcenter.com/announcements",
+  "giving": "https://new-life-spring.churchcenter.com/giving",
+  "live": "https://www.youtube.com/@NewLifeSpring/live",
+  "liveVerified": true,
+  "forms": {
+    "/contact": "https://new-life-spring.churchcenter.com/people/forms/1378820",
+    "/women": "https://new-life-spring.churchcenter.com/people/forms/1378820",
+    "/students": "https://new-life-spring.churchcenter.com/people/forms/1378820",
+    "/give": "https://new-life-spring.churchcenter.com/people/forms/1378820",
+    "/i-m-new": "https://new-life-spring.churchcenter.com/people/forms/1378820"
+  },
+  "media": {},
+  "launchApproved": false
+}

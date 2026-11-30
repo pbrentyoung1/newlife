@@ -10,7 +10,11 @@
     "dev": "ASTRO_TELEMETRY_DISABLED=1 astro dev",
     "build": "ASTRO_TELEMETRY_DISABLED=1 astro build",
     "preview": "ASTRO_TELEMETRY_DISABLED=1 astro preview",
-    "audit:brand": "node scripts/audit-branding.mjs"
+    "audit:brand": "node scripts/audit-branding.mjs",
+    "continuity:prepare": "node scripts/prepare-continuity.mjs",
+    "continuity:build": "node scripts/build-continuity.mjs && node scripts/prepare-redirects.mjs && node scripts/audit-continuity.mjs",
+    "continuity:preview": "node scripts/build-continuity.mjs --preview",
+    "continuity:media": "node scripts/inventory-media.mjs"
   },
   "overrides": {
     "vite": "^8.3.1"
@@ -20,6 +24,7 @@
     "@tailwindcss/vite": "^4.3.5",
     "astro": "^7.4.13",
     "tailwindcss": "^4.3.5",
-    "typescript": "^5.9.3"
+    "typescript": "^5.9.3",
+    "ultrahtml": "^1.7.0"
   }
 }

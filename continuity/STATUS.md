@@ -1,0 +1,44 @@
+# Continuity site status
+
+Updated November 29, 2026. Target launch December 2, before December 3 shutdown.
+
+Latest user direction: finish the web pages first; complete remaining forms last. Donna at office@newlifecrc.org is the requested recipient for all website forms. The anonymous-prayer-request choice remains unresolved and is deferred with the forms.
+
+## Completed
+
+- Isolated current-site clone on `continuity/current-site`; redesign source remains intact.
+- Preserved 68 pages and 277 public assets locally. Twenty discovered asset requests failed; this is not a complete Subsplash export.
+- Replaced retiring platform scripts, navigation, carousels, forms, and players with local rendering and explicit integration links/fallbacks.
+- Build produces 69 HTML pages including 404. Static audit passes for local links/assets, canonical prefixes, single DOM H1, and absence of live Subsplash/SnapPages dependencies. This does not prove visual parity or live server behavior.
+- Generated 72 permanent redirect mappings and validated every destination exists. `deployment/old-domain.htaccess` belongs ONLY on the old domain. Destination configuration is generated into `dist-continuity/.htaccess`.
+- Authenticated Hostinger; inspected existing newlifespring.org site. Cloud Startup, SSL/CDN enabled, automatic deployment off, about 87 GB disk free at inspection. Production backup/cutover not performed.
+- Created Planning Center Contact New Life form 1378820 with name/email and Message. Verified public form. Donna Molegraaf, matching office@newlifecrc.org, added to notification list as explicitly requested. No test submission sent.
+- Verified existing Church Center Giving page and Announcements page. Announcements currently has no published announcements.
+- Verified published Church Publishing Calendar (link-only, no upcoming events). Calendar and Giving links are wired into the clone. Verified YouTube live URL resolves to New Life Spring's Advent 2 service scheduled December 6, 2026 at 10 a.m. Central; actual playback is not tested.
+- Shared contact form now includes inquiry topics and serves the five identical contact, women, students, giving-inquiry, and visitor forms. Connect Card 1378821 has been created with its original questions; notification setup and public verification remain deferred, and it is not linked from the clone yet.
+- Corrected mobile hero, centered its actions, and retained an accessible H1 on pages whose original headings vary by breakpoint. Mobile menu and nested navigation respond to keyboard activation.
+- Reviewed all 68 pages at a 390px frame width. Found and corrected a source-layout edge case where an anchor preceding the youth page's first slide hid its content. The exact browser viewport override was ineffective, so responsive review uses a real same-origin iframe with a fixed CSS width.
+- Final responsive audit: 136 page/width combinations (all 68 pages at 320px and 390px) passed width, primary-heading presence, and broken-image checks. Evidence is recorded in `mobile-audit.json`. Desktop homepage and representative interior page visually inspected. This is not an exhaustive visual comparison of every page.
+
+## Remaining before launch
+
+- Reproduce remaining specialized forms from `form-inventory.json`; route notifications to Donna at office@newlifecrc.org. Keep prayer request responses within authorized staff access. Planning Center requires name/email, unlike the old optional-identity prayer form; resolve this difference explicitly.
+- Configure/verify Church Publishing calendar and internal announcement visibility. Do not publish private announcements on the public clone.
+- Verify livestream destination and current content (staff, hours, ministries).
+- Inventory A:\Sermon Recordings after download completes; map videos to the 30 captured message IDs and additional archive records. Folder not present at last check. Do not import incomplete downloads.
+- Check storage/bandwidth against media size, upload recordings, verify native video seeking/range responses. No video files are currently mapped.
+- Review the one missing leader portrait (source asset returned 403); text remains intact. Remaining visual refinements can be reviewed in the local preview.
+- Back up current Hostinger artifact; stage clone; validate actual HTTP status, HTTPS, redirects, forms, and playback.
+- Change `launchApproved` only for production release, regenerate, build, audit, and verify robots/canonical headers after upload. Current preview is deliberately noindex/disallowed.
+- Snapshot DNS; retain MX/TXT email records; configure both old-domain hostnames with valid TLS and redirects. Do not redirect unknown paths to homepage.
+- Verify both domains in Search Console, submit new sitemap/Change of Address after cutover, monitor indexing and old URL errors. Maintain old domain/redirect hosting indefinitely.
+
+## Build and operations
+
+Use Node satisfying package engines (bundled Node 24 works). `npm ci`, then `npm run continuity:build`. `npm run continuity:preview` serves the built preview locally. Original redesign build remains separate.
+
+`npm run continuity:prepare` regenerates source from the sibling `../capture` folder and `integrations.json`; build alone uses committed generated source/assets. Keep the raw capture backup. `npm run continuity:media -- "A:/Sermon Recordings"` inventories media without modifying source files.
+
+This temporary clone intentionally follows the old site's black/green layout instead of the redesign's design rules. Local video hosting is an explicit user-authorized exception to the redesign architecture's YouTube-first approach.
+
+No production deployment, DNS update, Search Console move, or repository push is complete yet. Prepared redirect rules still require a live Apache/LiteSpeed test; local mapping validation is not a server integration test.

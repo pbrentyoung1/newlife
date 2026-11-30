@@ -1,0 +1,28 @@
+---
+import pages from '../data/pages.json';
+import integrations from '../../integrations.json';
+import fonts from '../../fonts.json';
+export function getStaticPaths() {
+  return pages.map(page => ({params:{path:page.route==='/'?undefined:page.route.replace(/^\//,'').replace(/\/$/,'')},props:{page}}));
+}
+const {page}=Astro.props;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{page.title}</title>
+    <meta name="description" content={page.route==='/'?'New Life Church in Spring, Texas. Join us for Sunday worship at 10 a.m., explore our ministries, and watch recent messages.':page.title} />
+    <meta name="robots" content={integrations.launchApproved?'index,follow':'noindex,nofollow'} />
+    <link rel="canonical" href={'https://www.newlifespring.org'+page.route} />
+    {page.styles.map(href=><link rel="stylesheet" href={href} />)}
+    <link rel="stylesheet" href={fonts.stylesheet} />
+    <link rel="stylesheet" href="/continuity.css" />
+  </head>
+  <body class="sp-page">
+    <a class="skip-link" href="#sp-content">Skip to content</a>
+    <Fragment set:html={page.html} />
+    <script is:inline src="/continuity.js"></script>
+  </body>
+</html>
