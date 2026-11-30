@@ -99,3 +99,7 @@ YouTube takes priority when a row contains both sources. Changing provider prese
 Before editing: `git status`, then `git pull --ff-only` only with a clean working tree. After a successful update, review and commit the workbook, artwork, integrations, additional-sermons inventory and generated content, then push continuity/current-site. Do not force push or discard uncommitted edits. Excel files cannot be safely auto-merged: use one editor/computer at a time. The updater intentionally permits local uncommitted operator builds and records that in its package manifest.
 
 Rebuild ZIPs from the repository; they are not tracked. Preserve deployment ZIPs locally for rollback, and record actual uploads/checks in docs/DEPLOYMENTS.md. Logs/screenshots and browser sessions from the original computer are not transferred. Historical local planning documents are archived under docs/migration-history; this handoff and current branch docs supersede their earlier domain-migration instructions.
+
+## Fresh-checkout verification
+
+On November 30, a separate local clone of continuity/current-site completed npm ci and the full Windows PowerShell updater: 30 spreadsheet rows validated, 69 HTML pages built, audit errors empty, and UPLOAD-THIS.zip generated. The source capture used was the tracked continuity/source-capture directory. This confirms the handoff build; it is not a Hostinger deployment.
