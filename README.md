@@ -1,5 +1,7 @@
 # New Life Spring website
 
+The `main` branch contains the redesign for **www.newlifespring.org**, currently a protected, non-indexable preview. The separate `continuity/current-site` branch serves the temporary production clone at **www.newlifecrc.org**. See [Git/deployment strategy](docs/GIT_DEPLOYMENT_STRATEGY.md) and [deployment ledger](docs/DEPLOYMENTS.md).
+
 Mission-facing public website for New Life Christian Reformed Church in Spring, Texas.
 
 ## Stack

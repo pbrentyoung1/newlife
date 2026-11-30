@@ -1,5 +1,7 @@
 # Build and deployment rules
 
+These rules describe the redesign on `main`. The approved continuity exception uses `continuity.config.mjs`, `dist-continuity/`, and **www.newlifecrc.org** on `continuity/current-site`. See [Git/deployment strategy](GIT_DEPLOYMENT_STRATEGY.md). Both sites use deliberate deployments; the redesign is a protected preview until its later launch.
+
 - Production output must remain static and deploy from `dist/`.
 - Hostinger should use Node 24, run `npm ci`, and run `npm run build` from `main`.
 - Never configure Hostinger to serve the repository root once Astro source is committed.

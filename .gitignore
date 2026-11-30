@@ -3,3 +3,16 @@ dist/
 .astro/
 .DS_Store
 *.log
+
+# Media originals and secrets stay outside Git
+recordings/
+media-staging/
+*.mp4
+*.mp3
+*.wav
+*.mov
+*.m4v
+*.webm
+.env
+.env.*
+!.env.example
