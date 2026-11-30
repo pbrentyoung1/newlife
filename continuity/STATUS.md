@@ -27,7 +27,7 @@ Latest user direction: Brent will create the contact forms manually. Form creati
 - User-owned: manually create/configure forms using `form-inventory.json` as a reference. Website work: connect the final URLs in `integrations.json` when available. Existing form 1378820 is currently linked on Contact, Women, and I'm New; form 1378821 is not linked. Giving uses direct office contact and Students now leads to Youth. Anonymous prayer request behavior is also left to Brent's form setup.
 - Configure/verify Church Publishing calendar and internal announcement visibility. Do not publish private announcements on the public clone.
 - Verify livestream destination and current content (staff, hours, ministries).
-- Inventory A:\Sermon Recordings after download completes; map videos to the 30 captured message IDs and additional archive records. Folder not present at last check. Do not import incomplete downloads.
+- 2024 downloads verified locally: 12 sermons with video, audio, and artwork (3.971 GB); all 36 assets match completed-download checksums. Brent removed the duplicate folder. Six IDs match existing captured pages and six need new archive pages. See `MEDIA_2024.md` and `media-2024-manifest.json`. Other years have not been inventoried in this pass.
 - Check storage/bandwidth against media size, upload recordings, verify native video seeking/range responses. No video files are currently mapped.
 - Confirm council roster/day and source title conflicts recorded in `PAGE_REVIEW.md`. The missing source portrait was in the removed duplicate mobile roster; the retained roster uses available local images.
 - Back up current Hostinger artifact; stage clone; validate actual HTTP status, HTTPS, redirects, forms, and playback.

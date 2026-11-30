@@ -1,0 +1,355 @@
+{
+  "sourceRoot": "A:\\Sermon Recordings\\2024",
+  "verifiedAt": "2026-11-30T01:51:48.511Z",
+  "status": "verified-local-files-not-hosted",
+  "sermons": [
+    {
+      "id": "2gvy7mm",
+      "sourceId": "906590c7-45ff-4ad7-98ca-4931fa0e69f7",
+      "title": "Remnant - Pastor Doug Felts First Sermon",
+      "date": "2024-07-07",
+      "series": null,
+      "existingRoute": null,
+      "mediaDirectory": "/recordings/2024/2gvy7mm/",
+      "files": [
+        {
+          "name": "video.mp4",
+          "relativePath": "2024-07-07 -- Remnant - Pastor Doug Felts First Sermon -- 906590c7-45ff-4ad7-98ca-4931fa0e69f7\\video.mp4",
+          "bytes": 255224000,
+          "sha256": "ba65988ce1a9173bd44e2683d30c003b1614b55bd2f485fce53fd7fab60e8024"
+        },
+        {
+          "name": "audio.mp3",
+          "relativePath": "2024-07-07 -- Remnant - Pastor Doug Felts First Sermon -- 906590c7-45ff-4ad7-98ca-4931fa0e69f7\\audio.mp3",
+          "bytes": 70233694,
+          "sha256": "5b0f07087715eb05e682476f2a8397ae3673d8954bdb298f60a3e66a818e1f1e"
+        },
+        {
+          "name": "artwork.jpg",
+          "relativePath": "2024-07-07 -- Remnant - Pastor Doug Felts First Sermon -- 906590c7-45ff-4ad7-98ca-4931fa0e69f7\\artwork.jpg",
+          "bytes": 313471,
+          "sha256": "8c55ffa0d0e14f2da408dffcffd0970b4c30550618212e7b7448828b828540ae"
+        }
+      ]
+    },
+    {
+      "id": "6kqyk2m",
+      "sourceId": "a5afbd7a-a889-4b4c-9901-762107783186",
+      "title": "Reaching out in Faith - The Woman Who Touched Jesus",
+      "date": "2024-08-04",
+      "series": "One On One With Jesus - Sermon Series 2024",
+      "existingRoute": "/media/6kqyk2m/reaching-out-in-faith-the-woman-who-touched-jesus/",
+      "mediaDirectory": "/recordings/2024/6kqyk2m/",
+      "files": [
+        {
+          "name": "video.mp4",
+          "relativePath": "2024-08-04 -- Reaching out in Faith - The Woman Who Touched Jesus -- a5afbd7a-a889-4b4c-9901-762107783186\\video.mp4",
+          "bytes": 237229297,
+          "sha256": "15d6e1a9a20b2e26f09c12e4340311d9b25596230be6633d9fce7a054e0800ba"
+        },
+        {
+          "name": "audio.mp3",
+          "relativePath": "2024-08-04 -- Reaching out in Faith - The Woman Who Touched Jesus -- a5afbd7a-a889-4b4c-9901-762107783186\\audio.mp3",
+          "bytes": 50098928,
+          "sha256": "45713db62ea31fe11cf50cf9d89eafcd5d96b569e5ea2dfbab74ce6d08b75848"
+        },
+        {
+          "name": "artwork.jpg",
+          "relativePath": "2024-08-04 -- Reaching out in Faith - The Woman Who Touched Jesus -- a5afbd7a-a889-4b4c-9901-762107783186\\artwork.jpg",
+          "bytes": 157397,
+          "sha256": "5f95c66fa1b6f6a55f0a62336bd771a11e5997ccda75965820fc5a7c2800f5eb"
+        }
+      ]
+    },
+    {
+      "id": "7yzsv94",
+      "sourceId": "f2e242b8-b4e2-46d4-a36a-b50c7d830329",
+      "title": "I Am The Resurrection & The Life - Story of Lazarus (Part 1)",
+      "date": "2024-08-11",
+      "series": "One On One With Jesus - Sermon Series 2024",
+      "existingRoute": "/media/7yzsv94/i-am-the-resurrection-the-life-story-of-lazarus-part-1/",
+      "mediaDirectory": "/recordings/2024/7yzsv94/",
+      "files": [
+        {
+          "name": "video.mp4",
+          "relativePath": "2024-08-11 -- I Am The Resurrection & The Life - Story of Lazarus (Part 1) -- f2e242b8-b4e2-46d4-a36a-b50c7d830329\\video.mp4",
+          "bytes": 247173913,
+          "sha256": "2107b869acf842a8a22c867a698b833cae2cdb2fd62996415d2ea80195b982aa"
+        },
+        {
+          "name": "audio.mp3",
+          "relativePath": "2024-08-11 -- I Am The Resurrection & The Life - Story of Lazarus (Part 1) -- f2e242b8-b4e2-46d4-a36a-b50c7d830329\\audio.mp3",
+          "bytes": 43809478,
+          "sha256": "58b7182a945898cdba1db27f7757b8e3e95a66e8254b64c07afc93b3c8655b8c"
+        },
+        {
+          "name": "artwork.jpg",
+          "relativePath": "2024-08-11 -- I Am The Resurrection & The Life - Story of Lazarus (Part 1) -- f2e242b8-b4e2-46d4-a36a-b50c7d830329\\artwork.jpg",
+          "bytes": 92807,
+          "sha256": "fa0a8f8ce981a36c568cd29f9389745b164c2c9116b1a42f4501498765811b8a"
+        }
+      ]
+    },
+    {
+      "id": "ww2jzx8",
+      "sourceId": "c4e007ca-1243-41e7-886e-8fadc27e4e9d",
+      "title": "(1 + 1 = 2) Church Growth (Part 1)",
+      "date": "2024-08-25",
+      "series": null,
+      "existingRoute": null,
+      "mediaDirectory": "/recordings/2024/ww2jzx8/",
+      "files": [
+        {
+          "name": "video.mp4",
+          "relativePath": "2024-08-25 -- (1 + 1 = 2) Church Growth (Part 1) -- c4e007ca-1243-41e7-886e-8fadc27e4e9d\\video.mp4",
+          "bytes": 604832097,
+          "sha256": "fb53cd3eb481ef6ae911b6317bc4a1b3116be6e4252bd32c3b59701a334d7bba"
+        },
+        {
+          "name": "audio.mp3",
+          "relativePath": "2024-08-25 -- (1 + 1 = 2) Church Growth (Part 1) -- c4e007ca-1243-41e7-886e-8fadc27e4e9d\\audio.mp3",
+          "bytes": 47890432,
+          "sha256": "87b3b17f53e1175782ac852b8b559ed9587ebe41fa359037e8bbd6736b2d5442"
+        },
+        {
+          "name": "artwork.jpg",
+          "relativePath": "2024-08-25 -- (1 + 1 = 2) Church Growth (Part 1) -- c4e007ca-1243-41e7-886e-8fadc27e4e9d\\artwork.jpg",
+          "bytes": 425676,
+          "sha256": "6d4b52e14469c4539456681bf998654a248a34a6211abce05433a808b1828537"
+        }
+      ]
+    },
+    {
+      "id": "qy3n25p",
+      "sourceId": "6a2c9d7a-78d6-49a8-ab59-bea8fe7818eb",
+      "title": "I Am The Resurrection & The Life - Story of Lazarus (Part 2)",
+      "date": "2024-08-28",
+      "series": "One On One With Jesus - Sermon Series 2024",
+      "existingRoute": "/media/qy3n25p/i-am-the-resurrection-the-life-story-of-lazarus-part-2/",
+      "mediaDirectory": "/recordings/2024/qy3n25p/",
+      "files": [
+        {
+          "name": "video.mp4",
+          "relativePath": "2024-08-28 -- I Am The Resurrection & The Life - Story of Lazarus (Part 2) -- 6a2c9d7a-78d6-49a8-ab59-bea8fe7818eb\\video.mp4",
+          "bytes": 250734065,
+          "sha256": "62ef48109473154e48aa31d530d590275a6d10ed143fb4498d5c78b3ffc74d69"
+        },
+        {
+          "name": "audio.mp3",
+          "relativePath": "2024-08-28 -- I Am The Resurrection & The Life - Story of Lazarus (Part 2) -- 6a2c9d7a-78d6-49a8-ab59-bea8fe7818eb\\audio.mp3",
+          "bytes": 44992303,
+          "sha256": "a12a0f1610014359701a85e559075764c583f65dad8b36d37d1273ceedb6baa5"
+        },
+        {
+          "name": "artwork.jpg",
+          "relativePath": "2024-08-28 -- I Am The Resurrection & The Life - Story of Lazarus (Part 2) -- 6a2c9d7a-78d6-49a8-ab59-bea8fe7818eb\\artwork.jpg",
+          "bytes": 92807,
+          "sha256": "fa0a8f8ce981a36c568cd29f9389745b164c2c9116b1a42f4501498765811b8a"
+        }
+      ]
+    },
+    {
+      "id": "fkcmn7r",
+      "sourceId": "fa3cc359-d240-4371-8a6a-e2cb434bce14",
+      "title": "The Past - We Have Been Chosen by God",
+      "date": "2024-09-08",
+      "series": "Who am I? - Sermon Series 2024",
+      "existingRoute": "/media/fkcmn7r/the-past-we-have-been-chosen-by-god/",
+      "mediaDirectory": "/recordings/2024/fkcmn7r/",
+      "files": [
+        {
+          "name": "video.mp4",
+          "relativePath": "2024-09-08 -- The Past - We Have Been Chosen by God -- fa3cc359-d240-4371-8a6a-e2cb434bce14\\video.mp4",
+          "bytes": 399205758,
+          "sha256": "42e9c5d25cb79b2ec7bba9bdf4a8c3d369b1198d83665a75c2d2ee925e89b9b1"
+        },
+        {
+          "name": "audio.mp3",
+          "relativePath": "2024-09-08 -- The Past - We Have Been Chosen by God -- fa3cc359-d240-4371-8a6a-e2cb434bce14\\audio.mp3",
+          "bytes": 44662115,
+          "sha256": "9b557c4dcbe58fc9b7a06c3231194ea22a1652a8af611fa2550ef3126215ff67"
+        },
+        {
+          "name": "artwork.jpg",
+          "relativePath": "2024-09-08 -- The Past - We Have Been Chosen by God -- fa3cc359-d240-4371-8a6a-e2cb434bce14\\artwork.jpg",
+          "bytes": 62272,
+          "sha256": "80c8ee9f3fcb82bded55bea19365241440e55bbd229f52c484b52a2aec832757"
+        }
+      ]
+    },
+    {
+      "id": "r87dtz6",
+      "sourceId": "116e7ca3-8d93-4809-8107-1da004d06c33",
+      "title": "The Present - We Have Been Chosen By God",
+      "date": "2024-09-15",
+      "series": "Who am I? - Sermon Series 2024",
+      "existingRoute": "/media/r87dtz6/the-present-we-have-been-chosen-by-god/",
+      "mediaDirectory": "/recordings/2024/r87dtz6/",
+      "files": [
+        {
+          "name": "video.mp4",
+          "relativePath": "2024-09-15 -- The Present - We Have Been Chosen By God -- 116e7ca3-8d93-4809-8107-1da004d06c33\\video.mp4",
+          "bytes": 109165893,
+          "sha256": "051ea069bead4f68b8870bfc3bf457bcbbbc5631ebb7a3fee3b7f41fb75a2418"
+        },
+        {
+          "name": "audio.mp3",
+          "relativePath": "2024-09-15 -- The Present - We Have Been Chosen By God -- 116e7ca3-8d93-4809-8107-1da004d06c33\\audio.mp3",
+          "bytes": 15850935,
+          "sha256": "c3e50d634b7d4abcb984da1ee228772041e4b9ce46486e251eceee4b473df549"
+        },
+        {
+          "name": "artwork.jpg",
+          "relativePath": "2024-09-15 -- The Present - We Have Been Chosen By God -- 116e7ca3-8d93-4809-8107-1da004d06c33\\artwork.jpg",
+          "bytes": 62272,
+          "sha256": "80c8ee9f3fcb82bded55bea19365241440e55bbd229f52c484b52a2aec832757"
+        }
+      ]
+    },
+    {
+      "id": "y6t7bfy",
+      "sourceId": "e3eae87c-ef3f-4075-9cec-0f84786b5a95",
+      "title": "The Future - We Have Been Chosen By God",
+      "date": "2024-09-22",
+      "series": "Who am I? - Sermon Series 2024",
+      "existingRoute": "/media/y6t7bfy/the-future-we-have-been-chosen-by-god/",
+      "mediaDirectory": "/recordings/2024/y6t7bfy/",
+      "files": [
+        {
+          "name": "video.mp4",
+          "relativePath": "2024-09-22 -- The Future - We Have Been Chosen By God -- e3eae87c-ef3f-4075-9cec-0f84786b5a95\\video.mp4",
+          "bytes": 234663234,
+          "sha256": "f18d7910a53a93541583f53abd32c3c0e105a371583da762f4bb13ca22266b8f"
+        },
+        {
+          "name": "audio.mp3",
+          "relativePath": "2024-09-22 -- The Future - We Have Been Chosen By God -- e3eae87c-ef3f-4075-9cec-0f84786b5a95\\audio.mp3",
+          "bytes": 29552891,
+          "sha256": "80a286d1543c0eb6cad5b4b0c2695f04eff3ce3c26644a5353dc9bf63fa8d97e"
+        },
+        {
+          "name": "artwork.jpg",
+          "relativePath": "2024-09-22 -- The Future - We Have Been Chosen By God -- e3eae87c-ef3f-4075-9cec-0f84786b5a95\\artwork.jpg",
+          "bytes": 62272,
+          "sha256": "80c8ee9f3fcb82bded55bea19365241440e55bbd229f52c484b52a2aec832757"
+        }
+      ]
+    },
+    {
+      "id": "pjk5qgh",
+      "sourceId": "6ca298b0-7e62-4694-9a5f-2a500282462b",
+      "title": "Little Is Much When God Is In It",
+      "date": "2024-09-29",
+      "series": null,
+      "existingRoute": null,
+      "mediaDirectory": "/recordings/2024/pjk5qgh/",
+      "files": [
+        {
+          "name": "video.mp4",
+          "relativePath": "2024-09-29 -- Little Is Much When God Is In It -- 6ca298b0-7e62-4694-9a5f-2a500282462b\\video.mp4",
+          "bytes": 223721133,
+          "sha256": "4ec66931cd899b3c820a1b6ab0b4ab28204d4d90e18d5fb7ca8ac972c9c37bf8"
+        },
+        {
+          "name": "audio.mp3",
+          "relativePath": "2024-09-29 -- Little Is Much When God Is In It -- 6ca298b0-7e62-4694-9a5f-2a500282462b\\audio.mp3",
+          "bytes": 36725070,
+          "sha256": "14142e4f64bdc46e53f0e6bd4590482e098ff3fd018b0da2f52cef4531ee5c75"
+        },
+        {
+          "name": "artwork.jpg",
+          "relativePath": "2024-09-29 -- Little Is Much When God Is In It -- 6ca298b0-7e62-4694-9a5f-2a500282462b\\artwork.jpg",
+          "bytes": 211090,
+          "sha256": "e2050f498230b5ea39564eb4921eb5986808f0575e1601cd6c330ffd7191f06f"
+        }
+      ]
+    },
+    {
+      "id": "6ymqkm5",
+      "sourceId": "bab11e64-435b-4e20-ab5f-9aa9a1088b97",
+      "title": "Trusting God in Life's Battles (Part 1)",
+      "date": "2024-10-06",
+      "series": null,
+      "existingRoute": null,
+      "mediaDirectory": "/recordings/2024/6ymqkm5/",
+      "files": [
+        {
+          "name": "video.mp4",
+          "relativePath": "2024-10-06 -- Trusting God in Life's Battles (Part 1) -- bab11e64-435b-4e20-ab5f-9aa9a1088b97\\video.mp4",
+          "bytes": 274527171,
+          "sha256": "55bee30990dce2d9e0f77ac21b52fdb911806e85e6398d2b483d10f8267059e5"
+        },
+        {
+          "name": "audio.mp3",
+          "relativePath": "2024-10-06 -- Trusting God in Life's Battles (Part 1) -- bab11e64-435b-4e20-ab5f-9aa9a1088b97\\audio.mp3",
+          "bytes": 34363601,
+          "sha256": "7ebcb71246a6cb99071ddf4610656874c28f0575afe9012e1a7c41d6681faa12"
+        },
+        {
+          "name": "artwork.jpg",
+          "relativePath": "2024-10-06 -- Trusting God in Life's Battles (Part 1) -- bab11e64-435b-4e20-ab5f-9aa9a1088b97\\artwork.jpg",
+          "bytes": 256570,
+          "sha256": "ae14cc2095d7dc213decf86bdf5aa3882d545b6ceaa8e05df5e27ff6f9d001af"
+        }
+      ]
+    },
+    {
+      "id": "5h2y24q",
+      "sourceId": "975d14b1-0113-4d3b-b8f1-ebd8cceb1589",
+      "title": "Trusting God in Life's Battles (Part 2)",
+      "date": "2024-10-13",
+      "series": null,
+      "existingRoute": null,
+      "mediaDirectory": "/recordings/2024/5h2y24q/",
+      "files": [
+        {
+          "name": "video.mp4",
+          "relativePath": "2024-10-13 -- Trusting God in Life's Battles (Part 2) -- 975d14b1-0113-4d3b-b8f1-ebd8cceb1589\\video.mp4",
+          "bytes": 194469606,
+          "sha256": "690a0dddd03c18d606956c401eea1ec856b8bb40b25b0c6e5ec2a10c7580f40b"
+        },
+        {
+          "name": "audio.mp3",
+          "relativePath": "2024-10-13 -- Trusting God in Life's Battles (Part 2) -- 975d14b1-0113-4d3b-b8f1-ebd8cceb1589\\audio.mp3",
+          "bytes": 28958135,
+          "sha256": "4024b93658d76a5bee4f1aa80a883b800e0ccae71d5f0e1bf4f157d4684a5cd5"
+        },
+        {
+          "name": "artwork.jpg",
+          "relativePath": "2024-10-13 -- Trusting God in Life's Battles (Part 2) -- 975d14b1-0113-4d3b-b8f1-ebd8cceb1589\\artwork.jpg",
+          "bytes": 256722,
+          "sha256": "63e390f408a3da42f280f0de2b9f892f6d1dae6e5eb28d8b7e48b5678071054a"
+        }
+      ]
+    },
+    {
+      "id": "9dgk78m",
+      "sourceId": "1c50f324-a269-4ad0-9303-b171700d7a9b",
+      "title": "Two Paths One Walk",
+      "date": "2024-10-19",
+      "series": null,
+      "existingRoute": null,
+      "mediaDirectory": "/recordings/2024/9dgk78m/",
+      "files": [
+        {
+          "name": "video.mp4",
+          "relativePath": "2024-10-19 -- Two Paths One Walk -- 1c50f324-a269-4ad0-9303-b171700d7a9b\\video.mp4",
+          "bytes": 433886230,
+          "sha256": "f80ae99735fe3c0d5388eaa71a6e2a981923ccd55cafee4415f933513253b4a4"
+        },
+        {
+          "name": "audio.mp3",
+          "relativePath": "2024-10-19 -- Two Paths One Walk -- 1c50f324-a269-4ad0-9303-b171700d7a9b\\audio.mp3",
+          "bytes": 55755170,
+          "sha256": "2dcba837ce7bb66a381499fd7ee7f16462d938e008cd38304ef1d33d882ddaed"
+        },
+        {
+          "name": "artwork.jpg",
+          "relativePath": "2024-10-19 -- Two Paths One Walk -- 1c50f324-a269-4ad0-9303-b171700d7a9b\\artwork.jpg",
+          "bytes": 948309,
+          "sha256": "a4b7a87748f81725c84a826f5e78d684f72a3fff5a71bb9d27ebf360ac07eead"
+        }
+      ]
+    }
+  ]
+}
