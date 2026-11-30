@@ -1,5 +1,11 @@
 # New Life Spring website
 
+## Active deployment plan
+
+The temporary clone on `continuity/current-site` serves **www.newlifecrc.org** (`dist-continuity/`). The redesign on `main` stays at **www.newlifespring.org** as a protected preview (`dist/`). Use separate worktrees and deliberate deployments. See [Git/deployment strategy](docs/GIT_DEPLOYMENT_STRATEGY.md), [deployment ledger](docs/DEPLOYMENTS.md), and [clone Hostinger checklist](continuity/HOSTINGER_CHECKLIST.md).
+
+The stack and commands below describe the redesign. They must not be used to publish the clone.
+
 Mission-facing public website for New Life Christian Reformed Church in Spring, Texas.
 
 ## Stack

@@ -5,3 +5,14 @@ dist/
 *.log
 dist-continuity/
 .astro-continuity/
+recordings/
+media-staging/
+*.mp4
+*.mp3
+*.wav
+*.mov
+*.m4v
+*.webm
+.env
+.env.*
+!.env.example

@@ -2,6 +2,7 @@
 import pages from '../data/pages.json';
 import integrations from '../../integrations.json';
 import fonts from '../../fonts.json';
+import site from '../../site.json';
 export function getStaticPaths() {
   return pages.map(page => ({params:{path:page.route==='/'?undefined:page.route.replace(/^\//,'').replace(/\/$/,'')},props:{page}}));
 }
@@ -15,7 +16,7 @@ const {page}=Astro.props;
     <title>{page.title}</title>
     <meta name="description" content={page.route==='/'?'New Life Church in Spring, Texas. Join us for Sunday worship at 10 a.m., explore our ministries, and watch recent messages.':page.title} />
     <meta name="robots" content={integrations.launchApproved?'index,follow':'noindex,nofollow'} />
-    <link rel="canonical" href={'https://www.newlifespring.org'+page.route} />
+    <link rel="canonical" href={site.origin+page.route} />
     {page.styles.map(href=><link rel="stylesheet" href={href} />)}
     <link rel="stylesheet" href={fonts.stylesheet} />
     <link rel="stylesheet" href="/continuity.css" />

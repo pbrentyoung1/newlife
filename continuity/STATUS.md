@@ -2,6 +2,8 @@
 
 Updated November 29, 2026. Target launch December 2, before December 3 shutdown.
 
+**Revised plan:** clone production remains at **www.newlifecrc.org** on Hostinger. The redesign continues independently on `main` at **www.newlifespring.org** as a protected preview. Separate worktrees now exist. Canonicals, sitemap, and hosting rules are retargeted to the old domain. Cross-domain redirects and Search Console Change of Address are deferred until the redesign launch. See `HOSTINGER_CHECKLIST.md` and `../docs/GIT_DEPLOYMENT_STRATEGY.md`. Earlier review reports describe the previous plan and are historical evidence.
+
 Full page review completed locally: see [PAGE_REVIEW.md](PAGE_REVIEW.md) for all routes, fixes, checks, and remaining factual questions. Rebuilt shared navigation/footer, staff and council layouts, message cards, and contact/visitor pages. Fixed contrast, overlapping section shapes, responsive image grids, and template copy. Office hours confirmed Tuesday–Friday, 9 a.m.–2 p.m.; council roster/day remain provisional pending Brent's check.
 
 Latest user direction: Brent will create the contact forms manually. Form creation and configuration are user-owned; do not create or modify additional forms. Donna at office@newlifecrc.org remains the requested recipient. Connect the finished form URLs to the website when available. Existing forms are retained for Brent to reuse or replace.
@@ -12,7 +14,7 @@ Latest user direction: Brent will create the contact forms manually. Form creati
 - Preserved 68 pages and 277 public assets locally. Twenty discovered asset requests failed; this is not a complete Subsplash export.
 - Replaced retiring platform scripts, navigation, carousels, forms, and players with local rendering and explicit integration links/fallbacks.
 - Build produces 69 HTML pages including 404. Static audit passes for local links/assets, canonical prefixes, single DOM H1, and absence of live Subsplash/SnapPages dependencies. This does not prove visual parity or live server behavior.
-- Generated 72 permanent redirect mappings and validated every destination exists. `deployment/old-domain.htaccess` belongs ONLY on the old domain. Destination configuration is generated into `dist-continuity/.htaccess`.
+- Validated 72 same-domain page mappings. Only four navigation aliases generate page redirects; existing pages are served directly. `deployment/newlifecrc.htaccess` and `dist-continuity/.htaccess` normalize HTTP/apex to HTTPS/www. The obsolete cross-domain `old-domain.htaccess` was removed.
 - Authenticated Hostinger; inspected existing newlifespring.org site. Cloud Startup, SSL/CDN enabled, automatic deployment off, about 87 GB disk free at inspection. Production backup/cutover not performed.
 - Created Planning Center Contact New Life form 1378820 with name/email and Message. Verified public form. Donna Molegraaf, matching office@newlifecrc.org, added to notification list as explicitly requested. No test submission sent.
 - Verified existing Church Center Giving page and Announcements page. Announcements currently has no published announcements.
@@ -32,8 +34,8 @@ Latest user direction: Brent will create the contact forms manually. Form creati
 - Confirm council roster/day and source title conflicts recorded in `PAGE_REVIEW.md`. The missing source portrait was in the removed duplicate mobile roster; the retained roster uses available local images.
 - Back up current Hostinger artifact; stage clone; validate actual HTTP status, HTTPS, redirects, forms, and playback.
 - Change `launchApproved` only for production release, regenerate, build, audit, and verify robots/canonical headers after upload. Current preview is deliberately noindex/disallowed.
-- Snapshot DNS; retain MX/TXT email records; configure both old-domain hostnames with valid TLS and redirects. Do not redirect unknown paths to homepage.
-- Verify both domains in Search Console, submit new sitemap/Change of Address after cutover, monitor indexing and old URL errors. Maintain old domain/redirect hosting indefinitely.
+- Snapshot DNS; preserve email records; configure both newlifecrc.org hostnames with valid TLS, serving the clone with HTTPS/www normalization. Unknown paths return 404.
+- Maintain existing Search Console verification and sitemap for newlifecrc.org. Defer cross-domain redirects and Change of Address until the redesign is complete; keep old-domain hosting then for redirects.
 
 ## Build and operations
 

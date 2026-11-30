@@ -3,6 +3,7 @@ import path from 'node:path';
 import { parse, renderSync } from 'ultrahtml';
 import { querySelector, querySelectorAll } from 'ultrahtml/selector';
 import { refine } from './refine-continuity.mjs';
+const {origin}=JSON.parse(await fs.readFile('continuity/site.json','utf8'));
 
 const capture=path.resolve('../capture');
 const publicDir=path.resolve('continuity/public');
@@ -163,7 +164,7 @@ await fs.writeFile('continuity/src/data/pages.json',JSON.stringify(records));
 await fs.writeFile('continuity/src/data/media.json',JSON.stringify(mediaRecords,null,2));
 await fs.writeFile('continuity/form-inventory.json',JSON.stringify(forms,null,2));
 await fs.writeFile('continuity/readiness.json',JSON.stringify({generatedAt:new Date().toISOString(),pageCount:records.length,mediaCount:mediaRecords.length,issues:failures},null,2));
-await fs.writeFile('continuity/redirect-map.json',JSON.stringify([...records.map(p=>({from:p.route,to:'https://www.newlifespring.org'+p.route,status:301})),...Object.entries(aliases).map(([from,to])=>({from,to:'https://www.newlifespring.org'+to,status:301}))],null,2));
-await fs.writeFile(path.join(publicDir,'robots.txt'),config.launchApproved?'User-agent: *\nAllow: /\nSitemap: https://www.newlifespring.org/sitemap.xml\n':'User-agent: *\nDisallow: /\n');
-await fs.writeFile(path.join(publicDir,'sitemap.xml'),`<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${records.map(p=>`<url><loc>https://www.newlifespring.org${esc(p.route)}</loc></url>`).join('')}</urlset>`);
+await fs.writeFile('continuity/redirect-map.json',JSON.stringify([...records.map(p=>({from:p.route,to:origin+p.route,status:301})),...Object.entries(aliases).map(([from,to])=>({from,to:origin+to,status:301}))],null,2));
+await fs.writeFile(path.join(publicDir,'robots.txt'),config.launchApproved?'User-agent: *\nAllow: /\nSitemap: '+origin+'/sitemap.xml\n':'User-agent: *\nDisallow: /\n');
+await fs.writeFile(path.join(publicDir,'sitemap.xml'),`<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${records.map(p=>`<url><loc>${origin}${esc(p.route)}</loc></url>`).join('')}</urlset>`);
 console.log(JSON.stringify({pages:records.length,media:mediaRecords.length,forms:forms.length,issues:failures.length}));
