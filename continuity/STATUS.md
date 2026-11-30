@@ -2,6 +2,8 @@
 
 Updated November 29, 2026. Target launch December 2, before December 3 shutdown.
 
+Hostinger staging upload is now online at https://reasoned-lightgray-falcon-33.hostingersite.com/ (uploaded by Brent). All 68 pages and 84 referenced assets respond successfully; preview indexing blocks and 404 behavior verified. Served HTML rewrites canonical URLs and church email addresses to the temporary hostname; verify both on the production domain before launch. See `../docs/DEPLOYMENTS.md` for artifact identity, evidence, and remaining checks. DNS cutover and production release have not been performed.
+
 **Revised plan:** clone production remains at **www.newlifecrc.org** on Hostinger. The redesign continues independently on `main` at **www.newlifespring.org** as a protected preview. Separate worktrees now exist. Canonicals, sitemap, and hosting rules are retargeted to the old domain. Cross-domain redirects and Search Console Change of Address are deferred until the redesign launch. See `HOSTINGER_CHECKLIST.md` and `../docs/GIT_DEPLOYMENT_STRATEGY.md`. Earlier review reports describe the previous plan and are historical evidence.
 
 Full page review completed locally: see [PAGE_REVIEW.md](PAGE_REVIEW.md) for all routes, fixes, checks, and remaining factual questions. Rebuilt shared navigation/footer, staff and council layouts, message cards, and contact/visitor pages. Fixed contrast, overlapping section shapes, responsive image grids, and template copy. Office hours confirmed Tuesday–Friday, 9 a.m.–2 p.m.; council roster/day remain provisional pending Brent's check.
