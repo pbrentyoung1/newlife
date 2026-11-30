@@ -16,3 +16,5 @@ media-staging/
 .env
 .env.*
 !.env.example
+Media Updates/Backups/
+Media Updates/UPLOAD-THIS.zip*

@@ -1,0 +1,15 @@
+# Simple sermon spreadsheet updater
+
+User entry point: `../Media Updates/START HERE.txt`. Edit `Media Updates/Sermons.xlsx`, save/close Excel, double-click `Update Website.cmd`, and upload the resulting `UPLOAD-THIS.zip` manually. Workbook contains all 30 currently captured sermons. No server admin application or database is required.
+
+Implementation uses the existing continuity checkout and source capture. PowerShell reads XLSX XML directly, including Excel shared strings, inline strings and date cells; it does not require Excel automation or spreadsheet libraries at update time. Node 24 runs the validated importer and existing build. The updater checks the continuity branch and preserves indexing mode. It neither commits nor pushes edits. Source changes should be committed periodically by a repository maintainer, but Git knowledge is not needed for weekly updates.
+
+Columns: date, title, YouTube link, artwork filename, hosted MP4 path, standalone Yes/No, stable ID. Existing IDs and page URLs remain unchanged. A new row with a blank ID receives `sermon-YYYY-MM-DD` and `/media/sermon-YYYY-MM-DD/sermon/`; keep that row's date stable thereafter. This intentionally supports one new sermon per service date. New series management is outside this temporary workflow. Existing membership is retained unless explicitly marked standalone; new sermons are not automatically assigned to a series.
+
+Importer validates all rows before configuration changes and refuses missing existing rows, duplicate IDs, invalid dates, unknown IDs, non-video YouTube URLs, unsafe paths and missing artwork. Uploaded local MP4s must answer a range request with HTTP 206 and video/mp4 before packaging. This does not establish complete playback or file integrity; the separate upload strategy still applies. YouTube links are structurally validated; test playback after deployment.
+
+Each run backs up the workbook, integrations and additional-sermon inventory under ignored `Media Updates/Backups/`. Build or audit failure stops before creating a new upload artifact. An old ZIP may remain; the console explicitly says not to upload it. Import/build changes remain local after a failed build; backups permit recovery. Videos are never copied, uploaded or deleted by this updater.
+
+`package-continuity.ps1 -MediaUpdate` explicitly allows an uncommitted operator build. Its manifest identifies the base commit, dirty status, branch, current configuration hash, ZIP SHA-256 and indexing mode. Standard developer packaging still requires a clean checkout. The artifact is a prepared upload, never evidence of deployment. Keep dated artifacts and the associated Backups folder for rollback; redeploy a prior ZIP to roll back pages without deleting recordings.
+
+Validation performed November 29, 2026: XLSX read through Windows PowerShell 5, current 30-row dry run, invalid/duplicate/missing-artwork cases, new-sermon creation, stable existing URLs, repeat import, homepage/latest/sitemap inclusion, complete 69-page build/audit, and successful ZIP packaging. Workbook rendered and visually checked. Live hosting has not been changed by this tool setup.

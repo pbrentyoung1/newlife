@@ -10,6 +10,10 @@ const publicDir=path.resolve('continuity/public');
 const pages=JSON.parse(await fs.readFile(path.join(capture,'pages.json'),'utf8'));
 const assets=JSON.parse(await fs.readFile(path.join(capture,'assets.json'),'utf8'));
 const config=JSON.parse(await fs.readFile('continuity/integrations.json','utf8'));
+let additional=[];
+try{additional=JSON.parse(await fs.readFile('continuity/additional-sermons.json','utf8'));}catch(e){if(e.code!=='ENOENT')throw e;}
+const sermonTemplate=pages.find(p=>p.route.startsWith('/media/')&&!p.route.startsWith('/media/series/')&&p.status===200);
+for(const sermon of additional)pages.push({...sermonTemplate,route:sermon.route,customSermon:true});
 const manifest=new Map(assets.map(a=>[a.url,a]));
 const failures=[],forms=[],records=[];
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;').replaceAll('>','&gt;');
@@ -41,8 +45,9 @@ for(const p of pages.filter(p=>p.status===200&&p.route.startsWith('/media/')&&!p
  const id=p.route.split('/')[2];
  const image=querySelector(ast,'meta[property="og:image"]')?.attributes.content;
  const date=text(main).match(/(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\s+\d{1,2},?\s+\d{4}/)?.[0]||null;
- mediaRecords.push({id,title,route:normalize(p.route),date,poster:local(image||''),...(config.media[id]||{})});
+ mediaRecords.push({id,title,route:normalize(p.route),date,poster:local(image||''),...(p.customSermon?{customSermon:true}:{}),...(config.media[id]||{})});
 }
+mediaRecords.sort((a,b)=>Date.parse(b.date)-Date.parse(a.date));
 function player(id){
  const record=mediaRecords.find(r=>r.id===id);
  const entry=config.media[id];
@@ -74,7 +79,8 @@ for(const p of pages.filter(p=>p.status===200&&!p.route.includes('.'))){
   const type=a['data-type'];
   if(type==='subsplash_media'){
    const holder=querySelector(n,'[data-source]');let id=holder?.attributes['data-source'];
-   if(id==='*'||!id)id=mediaRecords[0]?.id;
+   if(p.customSermon)id=p.route.split('/')[2];
+   else if(id==='*'||!id)id=mediaRecords[0]?.id;
    replace(n,p.route==='/live-streaming'?panel('Watch live','Join us Sundays at 10:00 a.m. Central Time.',config.live,'Watch on YouTube'):player(id));
   }else if(type==='subsplash_promo'){
    replace(n,panel('Stay connected','Find our church community on Church Center.',config.churchCenter,'Open Church Center'));
@@ -108,7 +114,7 @@ for(const p of pages.filter(p=>p.status===200&&!p.route.includes('.'))){
   }
   if(n.name==='a'&&attrs.href){
    try{const u=new URL(attrs.href.replaceAll('&amp;','&'),p.url);
-    if(u.hostname.replace(/^www\./,'')==='newlifecrc.org')attrs.href=local(u.href)||normalize(u.pathname)+u.search+u.hash;
+    if(u.hostname.replace(/^www\./,'')==='newlifecrc.org')attrs.href=u.pathname.startsWith('/recordings/')?u.pathname+u.search+u.hash:local(u.href)||normalize(u.pathname)+u.search+u.hash;
     else if(/subsplash|snappages/.test(u.hostname)){attrs.href='/contact/';delete attrs.target;}
     if(attrs.href==='https://office@newlifecrc.org')attrs.href='mailto:office@newlifecrc.org';
    }catch{}

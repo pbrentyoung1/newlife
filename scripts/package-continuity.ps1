@@ -1,3 +1,4 @@
+param([switch]$MediaUpdate)
 $ErrorActionPreference = 'Stop'
 $siteRoot = Split-Path -Parent $PSScriptRoot
 $buildRoot = Join-Path $siteRoot 'dist-continuity'
@@ -5,7 +6,7 @@ $artifactRoot = Join-Path (Split-Path -Parent $siteRoot) 'artifacts'
 $siteConfig = Get-Content -LiteralPath (Join-Path $siteRoot 'continuity/site.json') -Raw | ConvertFrom-Json
 $branch = (& git -C $siteRoot branch --show-current)
 if ($branch -ne $siteConfig.branch) { throw 'Package the clone only from continuity/current-site.' }
-if (& git -C $siteRoot status --porcelain) { throw 'Commit changes before packaging a reproducible deployment artifact.' }
+if ((& git -C $siteRoot status --porcelain) -and -not $MediaUpdate) { throw 'Commit changes before packaging a reproducible deployment artifact.' }
 if (-not (Test-Path -LiteralPath (Join-Path $buildRoot '.htaccess'))) { throw 'Run the continuity build and redirect preparation first.' }
 if (Test-Path -LiteralPath (Join-Path $buildRoot '__responsive-qa.html')) { throw 'Rebuild to remove the local QA harness before packaging.' }
 $builtRules = Get-Content -LiteralPath (Join-Path $buildRoot '.htaccess') -Raw
@@ -28,6 +29,8 @@ $manifest = [ordered]@{
   targetOrigin = $siteConfig.origin
   mode = $buildMode
   purpose = 'Prepared artifact, not a deployment. Follow continuity/HOSTINGER_CHECKLIST.md.'
+  mediaUpdate = [bool]$MediaUpdate
+  integrationsSha256 = (Get-FileHash -LiteralPath (Join-Path $siteRoot 'continuity/integrations.json')).Hash
 }
 $manifest | ConvertTo-Json | Set-Content -LiteralPath ($archivePath + '.json') -Encoding utf8
 Write-Output $archivePath

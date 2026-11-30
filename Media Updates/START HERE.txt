@@ -1,0 +1,50 @@
+WEEKLY SERMON UPDATE
+
+1. Open Sermons.xlsx. Existing sermons are already filled in.
+2. Edit a row, or add a new row below the last sermon:
+   Date: enter the service date (for example 2026-12-06).
+   Title: the sermon title.
+   YouTube link: paste the video's Share link. Not the channel link.
+   Artwork: put a JPG/PNG/WebP in the Artwork folder and enter its filename.
+   Hosted MP4: leave blank for YouTube. Otherwise enter its uploaded path,
+     for example /recordings/2024/6kqyk2m/video.mp4.
+   Standalone: Yes for a standalone sermon. No preserves existing grouping.
+   ID: DO NOT CHANGE existing IDs. Leave blank for a new weekly sermon.
+3. Save and CLOSE Excel. Double-click Update Website.cmd.
+4. Wait for SUCCESS. Upload UPLOAD-THIS.zip to Hostinger.
+5. Extract into a temporary folder. Move its CONTENTS into the real
+   public_html, merging folders and replacing matching files.
+   Do not move the temporary folder itself. Preserve recordings/.
+6. Open the changed page on the hosted site and test Play.
+
+SWITCH A RECORDING TO YOUTUBE
+Paste the YouTube link into its EXISTING row. Keep its ID and date.
+YouTube takes priority over Hosted MP4. Nothing deletes the old recording.
+
+ARTWORK
+Existing /legacy/... and /sermon-artwork/... values already work.
+For new artwork, use a simple filename such as advent.jpg in Artwork.
+Blank artwork keeps existing artwork; a new sermon without artwork uses
+a simple New Life placeholder. The YouTube player uses YouTube's thumbnail.
+
+IMPORTANT
+- Use one new sermon per date. Leave new ID blank, including on later edits.
+  Once published, keep that new row's date unchanged (it supplies its ID).
+- Do not delete existing rows. Missing video links on old rows show a
+  restoration notice. New rows require a video link or uploaded MP4.
+- This simple updater does not create new series. New sermons can be
+  standalone; existing series membership is preserved unless set to Yes.
+- Videos stay outside this folder and Git. Upload MP4 files separately.
+- Backups holds copies of the sheet and settings before each run.
+- A STOPPED message means DO NOT upload an older ZIP. Fix the listed error.
+- This runs locally, without Codex or an AI subscription. Keep this folder
+  in the site checkout; it needs the adjacent scripts, source capture and
+  installed Node.js/dependencies. It is not a portable standalone app.
+- hosting-url.txt is used to check uploaded MP4 files. After the domain
+  cutover, change it to https://www.newlifecrc.org.
+- The updater preserves the current indexing setting. It does not launch
+  the site, change DNS, upload files, commit Git changes, or delete media.
+
+FOR ANOTHER MAINTAINER
+Open the same Media Updates folder on this computer. No new login is needed
+to build. Hostinger access is needed for the final upload.

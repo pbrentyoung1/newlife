@@ -9,6 +9,7 @@ async function inspect(file){const html=await fs.readFile(file,'utf8');const dom
   const raw=n.attributes.src||n.attributes.href;if(!raw||raw.startsWith('#')||/^(mailto|tel|data):/.test(raw))continue;
   if(/^https?:/.test(raw)){if(/(?:snappages|subsplash)/.test(raw))errors.push({file,issue:'Legacy dependency',url:raw});continue;}
   const base='https://local/'+path.relative(root,path.dirname(file)).replaceAll('\\','/')+'/';const u=new URL(raw,base);let target=path.join(root,decodeURIComponent(u.pathname));if(!path.extname(target))target=path.join(target,'index.html');
+  if(raw.startsWith('/recordings/'))continue; // Uploaded separately; updater verifies these against the host before packaging.
   if(!await exists(target))errors.push({file:path.relative(root,file),issue:'Missing local target',url:raw});
  }
  if(file!==path.join(root,'404.html')){const canonical=querySelector(dom,'link[rel="canonical"]')?.attributes.href;const route='/'+path.relative(root,file).replaceAll('\\','/').replace(/index\.html$/,'');if(canonical!==origin+route)errors.push({file,issue:'Invalid canonical',canonical,expected:origin+route});}

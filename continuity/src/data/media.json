@@ -1,11 +1,12 @@
 [
   {
     "id": "cfsgwz7",
-    "title": "WATCH LIVE- Sunday Service from New Life Church!",
+    "title": "Sunday Service from New Life Church!",
     "route": "/media/cfsgwz7/watch-live-sunday-service-from-new-life-church/",
     "date": "Nov 29, 2026",
     "poster": null,
-    "youtubeId": "LMVcJWU3Ync"
+    "youtubeId": "LMVcJWU3Ync",
+    "standalone": false
   },
   {
     "id": "m9sc7vq",
@@ -18,199 +19,227 @@
   },
   {
     "id": "vt2xtck",
-    "title": "WATCH LIVE- Sunday Service from New Life Church!",
+    "title": "Sunday Service from New Life Church!",
     "route": "/media/vt2xtck/watch-live-sunday-service-from-new-life-church/",
     "date": "Nov 15, 2026",
     "poster": "/legacy/assets/9ccfbfcfd0318374.jpg",
-    "youtubeId": "3NHKS9ZYFYE"
+    "youtubeId": "3NHKS9ZYFYE",
+    "standalone": false
   },
   {
     "id": "k8nbvfj",
     "title": "Sunday Morning Service",
     "route": "/media/k8nbvfj/sunday-morning-service/",
     "date": "Nov 8, 2026",
-    "poster": null
+    "poster": null,
+    "standalone": false
   },
   {
     "id": "dmdyz78",
-    "title": "WATCH LIVE- Sunday Service from New Life Church!",
+    "title": "Sunday Service from New Life Church!",
     "route": "/media/dmdyz78/watch-live-sunday-service-from-new-life-church/",
     "date": "Nov 1, 2026",
-    "poster": "/legacy/assets/9ccfbfcfd0318374.jpg"
+    "poster": "/legacy/assets/9ccfbfcfd0318374.jpg",
+    "standalone": false
   },
   {
     "id": "mq8y38x",
-    "title": "WATCH LIVE- Sunday Service from New Life Church!",
+    "title": "Sunday Service from New Life Church!",
     "route": "/media/mq8y38x/watch-live-sunday-service-from-new-life-church/",
     "date": "Oct 25, 2026",
-    "poster": "/legacy/assets/9ccfbfcfd0318374.jpg"
+    "poster": "/legacy/assets/9ccfbfcfd0318374.jpg",
+    "standalone": false
   },
   {
     "id": "tg6w24q",
     "title": "10/25/26 Church From Newlife",
     "route": "/media/tg6w24q/10-25-26-church-from-newlife/",
     "date": "Oct 25, 2026",
-    "poster": null
+    "poster": null,
+    "standalone": false
   },
   {
     "id": "fjc2nbv",
-    "title": "WATCH LIVE- Sunday Service from New Life Church!",
+    "title": "Sunday Service from New Life Church!",
     "route": "/media/fjc2nbv/watch-live-sunday-service-from-new-life-church/",
     "date": "Oct 18, 2026",
-    "poster": "/legacy/assets/9ccfbfcfd0318374.jpg"
+    "poster": "/legacy/assets/9ccfbfcfd0318374.jpg",
+    "standalone": false
   },
   {
     "id": "mfj9hjr",
-    "title": "WATCH LIVE- Sunday Service from New Life Church!",
+    "title": "Sunday Service from New Life Church!",
     "route": "/media/mfj9hjr/watch-live-sunday-service-from-new-life-church/",
     "date": "Oct 11, 2026",
-    "poster": "/legacy/assets/9ccfbfcfd0318374.jpg"
+    "poster": "/legacy/assets/9ccfbfcfd0318374.jpg",
+    "standalone": false
   },
   {
     "id": "vbw84bd",
-    "title": "WATCH LIVE- Sunday Service from New Life Church!",
+    "title": "Sunday Service from New Life Church!",
     "route": "/media/vbw84bd/watch-live-sunday-service-from-new-life-church/",
     "date": "Oct 4, 2026",
-    "poster": "/legacy/assets/9ccfbfcfd0318374.jpg"
+    "poster": "/legacy/assets/9ccfbfcfd0318374.jpg",
+    "standalone": false
   },
   {
     "id": "9k2y22x",
-    "title": "WATCH LIVE- Sunday Service from New Life Church!",
+    "title": "Sunday Service from New Life Church!",
     "route": "/media/9k2y22x/watch-live-sunday-service-from-new-life-church/",
     "date": "Sep 27, 2026",
-    "poster": "/legacy/assets/9ccfbfcfd0318374.jpg"
+    "poster": "/legacy/assets/9ccfbfcfd0318374.jpg",
+    "standalone": false
   },
   {
     "id": "6tnffq5",
-    "title": "WATCH LIVE- Sunday Service from New Life Church!",
+    "title": "Sunday Service from New Life Church!",
     "route": "/media/6tnffq5/watch-live-sunday-service-from-new-life-church/",
     "date": "Sep 20, 2026",
-    "poster": "/legacy/assets/9ccfbfcfd0318374.jpg"
-  },
-  {
-    "id": "y6t7bfy",
-    "title": "The Future - We Have Been Chosen By God",
-    "route": "/media/y6t7bfy/the-future-we-have-been-chosen-by-god/",
-    "date": "Sep 22, 2024",
-    "poster": "/legacy/assets/03a0368711f3d80e.jpg"
-  },
-  {
-    "id": "r87dtz6",
-    "title": "The Present - We Have Been Chosen By God",
-    "route": "/media/r87dtz6/the-present-we-have-been-chosen-by-god/",
-    "date": "Sep 15, 2024",
-    "poster": "/legacy/assets/03a0368711f3d80e.jpg"
-  },
-  {
-    "id": "fkcmn7r",
-    "title": "The Past - We Have Been Chosen by God",
-    "route": "/media/fkcmn7r/the-past-we-have-been-chosen-by-god/",
-    "date": "Sep 8, 2024",
-    "poster": "/legacy/assets/03a0368711f3d80e.jpg"
-  },
-  {
-    "id": "qy3n25p",
-    "title": "I Am The Resurrection & The Life - Story of Lazarus (Part 2)",
-    "route": "/media/qy3n25p/i-am-the-resurrection-the-life-story-of-lazarus-part-2/",
-    "date": "Aug 28, 2024",
-    "poster": "/legacy/assets/75cf698167f7e2ef.jpg"
-  },
-  {
-    "id": "7yzsv94",
-    "title": "I Am The Resurrection & The Life - Story of Lazarus (Part 1)",
-    "route": "/media/7yzsv94/i-am-the-resurrection-the-life-story-of-lazarus-part-1/",
-    "date": "Aug 11, 2024",
-    "poster": "/legacy/assets/75cf698167f7e2ef.jpg"
-  },
-  {
-    "id": "6kqyk2m",
-    "title": "Reaching out in Faith - The Woman Who Touched Jesus",
-    "route": "/media/6kqyk2m/reaching-out-in-faith-the-woman-who-touched-jesus/",
-    "date": "Aug 4, 2024",
-    "poster": "/legacy/assets/4f96a70e52acbc3e.jpg"
-  },
-  {
-    "id": "4x65zsq",
-    "title": "Mount Horeb",
-    "route": "/media/4x65zsq/mount-horeb/",
-    "date": "Mar 23, 2025",
-    "poster": "/legacy/assets/47febdf3c2c78134.jpg"
-  },
-  {
-    "id": "fsjvjhr",
-    "title": "Mount Zion",
-    "route": "/media/fsjvjhr/mount-zion/",
-    "date": "Mar 30, 2025",
-    "poster": "/legacy/assets/b63317d42f02a88c.jpg"
+    "poster": "/legacy/assets/9ccfbfcfd0318374.jpg",
+    "standalone": false
   },
   {
     "id": "npsmmr2",
     "title": "Built For Eternity",
     "route": "/media/npsmmr2/built-for-eternity/",
     "date": "Aug 24, 2025",
-    "poster": "/legacy/assets/846016bdec8700eb.jpg"
+    "poster": "/legacy/assets/846016bdec8700eb.jpg",
+    "standalone": false
   },
   {
     "id": "s2pn8jm",
     "title": "Sunday Service from New Life Church!",
     "route": "/media/s2pn8jm/sunday-service-from-new-life-church/",
     "date": "Aug 24, 2025",
-    "poster": "/legacy/assets/11a8bf3fae8f8df6.jpg"
+    "poster": "/legacy/assets/11a8bf3fae8f8df6.jpg",
+    "standalone": false
   },
   {
     "id": "fcnwbdb",
     "title": "Sowing For Eternity",
     "route": "/media/fcnwbdb/sowing-for-eternity/",
     "date": "Aug 17, 2025",
-    "poster": "/legacy/assets/846016bdec8700eb.jpg"
+    "poster": "/legacy/assets/846016bdec8700eb.jpg",
+    "standalone": false
   },
   {
     "id": "hyc6kvw",
     "title": "You Are Not Alone: Parenting With The God Who Sees",
     "route": "/media/hyc6kvw/you-are-not-alone-parenting-with-the-god-who-sees/",
     "date": "Aug 10, 2025",
-    "poster": "/legacy/assets/846016bdec8700eb.jpg"
-  },
-  {
-    "id": "fr8vsh8",
-    "title": "The Rock Beneath the Storm",
-    "route": "/media/fr8vsh8/the-rock-beneath-the-storm/",
-    "date": "Jun 1, 2025",
-    "poster": "/legacy/assets/bc48a1ec1a71ea48.jpg"
-  },
-  {
-    "id": "ksx8w5k",
-    "title": "Repent and Believe the Gospel",
-    "route": "/media/ksx8w5k/repent-and-believe-the-gospel/",
-    "date": "Jun 8, 2025",
-    "poster": "/legacy/assets/bc48a1ec1a71ea48.jpg"
-  },
-  {
-    "id": "c8fbbv6",
-    "title": "Rooted in Christ",
-    "route": "/media/c8fbbv6/rooted-in-christ/",
-    "date": "Jun 15, 2025",
-    "poster": "/legacy/assets/846016bdec8700eb.jpg"
-  },
-  {
-    "id": "2s5kzfq",
-    "title": "Love One Another",
-    "route": "/media/2s5kzfq/love-one-another/",
-    "date": "Jun 29, 2025",
-    "poster": "/legacy/assets/bc48a1ec1a71ea48.jpg"
+    "poster": "/legacy/assets/846016bdec8700eb.jpg",
+    "standalone": false
   },
   {
     "id": "gts64x8",
     "title": "Contentment",
     "route": "/media/gts64x8/contentment/",
     "date": "Aug 3, 2025",
-    "poster": "/legacy/assets/846016bdec8700eb.jpg"
+    "poster": "/legacy/assets/846016bdec8700eb.jpg",
+    "standalone": false
   },
   {
     "id": "hm22gmv",
     "title": "The Lamp and The Light",
     "route": "/media/hm22gmv/the-lamp-and-the-light/",
     "date": "Jul 20, 2025",
-    "poster": "/legacy/assets/846016bdec8700eb.jpg"
+    "poster": "/legacy/assets/846016bdec8700eb.jpg",
+    "standalone": false
+  },
+  {
+    "id": "2s5kzfq",
+    "title": "Love One Another",
+    "route": "/media/2s5kzfq/love-one-another/",
+    "date": "Jun 29, 2025",
+    "poster": "/legacy/assets/bc48a1ec1a71ea48.jpg",
+    "standalone": false
+  },
+  {
+    "id": "c8fbbv6",
+    "title": "Rooted in Christ",
+    "route": "/media/c8fbbv6/rooted-in-christ/",
+    "date": "Jun 15, 2025",
+    "poster": "/legacy/assets/846016bdec8700eb.jpg",
+    "standalone": false
+  },
+  {
+    "id": "ksx8w5k",
+    "title": "Repent and Believe the Gospel",
+    "route": "/media/ksx8w5k/repent-and-believe-the-gospel/",
+    "date": "Jun 8, 2025",
+    "poster": "/legacy/assets/bc48a1ec1a71ea48.jpg",
+    "standalone": false
+  },
+  {
+    "id": "fr8vsh8",
+    "title": "The Rock Beneath the Storm",
+    "route": "/media/fr8vsh8/the-rock-beneath-the-storm/",
+    "date": "Jun 1, 2025",
+    "poster": "/legacy/assets/bc48a1ec1a71ea48.jpg",
+    "standalone": false
+  },
+  {
+    "id": "fsjvjhr",
+    "title": "Mount Zion",
+    "route": "/media/fsjvjhr/mount-zion/",
+    "date": "Mar 30, 2025",
+    "poster": "/legacy/assets/b63317d42f02a88c.jpg",
+    "standalone": false
+  },
+  {
+    "id": "4x65zsq",
+    "title": "Mount Horeb",
+    "route": "/media/4x65zsq/mount-horeb/",
+    "date": "Mar 23, 2025",
+    "poster": "/legacy/assets/47febdf3c2c78134.jpg",
+    "standalone": false
+  },
+  {
+    "id": "y6t7bfy",
+    "title": "The Future - We Have Been Chosen By God",
+    "route": "/media/y6t7bfy/the-future-we-have-been-chosen-by-god/",
+    "date": "Sep 22, 2024",
+    "poster": "/legacy/assets/03a0368711f3d80e.jpg",
+    "standalone": false
+  },
+  {
+    "id": "r87dtz6",
+    "title": "The Present - We Have Been Chosen By God",
+    "route": "/media/r87dtz6/the-present-we-have-been-chosen-by-god/",
+    "date": "Sep 15, 2024",
+    "poster": "/legacy/assets/03a0368711f3d80e.jpg",
+    "standalone": false
+  },
+  {
+    "id": "fkcmn7r",
+    "title": "The Past - We Have Been Chosen by God",
+    "route": "/media/fkcmn7r/the-past-we-have-been-chosen-by-god/",
+    "date": "Sep 8, 2024",
+    "poster": "/legacy/assets/03a0368711f3d80e.jpg",
+    "standalone": false
+  },
+  {
+    "id": "qy3n25p",
+    "title": "I Am The Resurrection & The Life - Story of Lazarus (Part 2)",
+    "route": "/media/qy3n25p/i-am-the-resurrection-the-life-story-of-lazarus-part-2/",
+    "date": "Aug 28, 2024",
+    "poster": "/legacy/assets/75cf698167f7e2ef.jpg",
+    "standalone": false
+  },
+  {
+    "id": "7yzsv94",
+    "title": "I Am The Resurrection & The Life - Story of Lazarus (Part 1)",
+    "route": "/media/7yzsv94/i-am-the-resurrection-the-life-story-of-lazarus-part-1/",
+    "date": "Aug 11, 2024",
+    "poster": "/legacy/assets/75cf698167f7e2ef.jpg",
+    "standalone": false
+  },
+  {
+    "id": "6kqyk2m",
+    "title": "Reaching out in Faith - The Woman Who Touched Jesus",
+    "route": "/media/6kqyk2m/reaching-out-in-faith-the-woman-who-touched-jesus/",
+    "date": "Aug 4, 2024",
+    "poster": "/legacy/assets/4f96a70e52acbc3e.jpg",
+    "standalone": false
   }
 ]

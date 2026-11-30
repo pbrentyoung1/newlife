@@ -13,9 +13,189 @@
     "/i-m-new": "https://new-life-spring.churchcenter.com/people/forms/1378820"
   },
   "media": {
-    "cfsgwz7": { "youtubeId": "LMVcJWU3Ync" },
-    "m9sc7vq": { "youtubeId": "ZT8mUERsq5Q", "title": "The Letters", "standalone": true, "poster": "/sermon-artwork/the-letters.jpg" },
-    "vt2xtck": { "youtubeId": "3NHKS9ZYFYE" }
+    "cfsgwz7": {
+      "youtubeId": "LMVcJWU3Ync",
+      "title": "Sunday Service from New Life Church!",
+      "date": "Nov 29, 2026",
+      "poster": null,
+      "standalone": false
+    },
+    "m9sc7vq": {
+      "youtubeId": "ZT8mUERsq5Q",
+      "title": "The Letters",
+      "standalone": true,
+      "poster": "/sermon-artwork/the-letters.jpg",
+      "date": "Nov 22, 2026"
+    },
+    "vt2xtck": {
+      "youtubeId": "3NHKS9ZYFYE",
+      "title": "Sunday Service from New Life Church!",
+      "date": "Nov 15, 2026",
+      "poster": "/legacy/assets/9ccfbfcfd0318374.jpg",
+      "standalone": false
+    },
+    "k8nbvfj": {
+      "title": "Sunday Morning Service",
+      "date": "Nov 8, 2026",
+      "poster": null,
+      "standalone": false
+    },
+    "dmdyz78": {
+      "title": "Sunday Service from New Life Church!",
+      "date": "Nov 1, 2026",
+      "poster": "/legacy/assets/9ccfbfcfd0318374.jpg",
+      "standalone": false
+    },
+    "mq8y38x": {
+      "title": "Sunday Service from New Life Church!",
+      "date": "Oct 25, 2026",
+      "poster": "/legacy/assets/9ccfbfcfd0318374.jpg",
+      "standalone": false
+    },
+    "tg6w24q": {
+      "title": "10/25/26 Church From Newlife",
+      "date": "Oct 25, 2026",
+      "poster": null,
+      "standalone": false
+    },
+    "fjc2nbv": {
+      "title": "Sunday Service from New Life Church!",
+      "date": "Oct 18, 2026",
+      "poster": "/legacy/assets/9ccfbfcfd0318374.jpg",
+      "standalone": false
+    },
+    "mfj9hjr": {
+      "title": "Sunday Service from New Life Church!",
+      "date": "Oct 11, 2026",
+      "poster": "/legacy/assets/9ccfbfcfd0318374.jpg",
+      "standalone": false
+    },
+    "vbw84bd": {
+      "title": "Sunday Service from New Life Church!",
+      "date": "Oct 4, 2026",
+      "poster": "/legacy/assets/9ccfbfcfd0318374.jpg",
+      "standalone": false
+    },
+    "9k2y22x": {
+      "title": "Sunday Service from New Life Church!",
+      "date": "Sep 27, 2026",
+      "poster": "/legacy/assets/9ccfbfcfd0318374.jpg",
+      "standalone": false
+    },
+    "6tnffq5": {
+      "title": "Sunday Service from New Life Church!",
+      "date": "Sep 20, 2026",
+      "poster": "/legacy/assets/9ccfbfcfd0318374.jpg",
+      "standalone": false
+    },
+    "y6t7bfy": {
+      "title": "The Future - We Have Been Chosen By God",
+      "date": "Sep 22, 2024",
+      "poster": "/legacy/assets/03a0368711f3d80e.jpg",
+      "standalone": false
+    },
+    "r87dtz6": {
+      "title": "The Present - We Have Been Chosen By God",
+      "date": "Sep 15, 2024",
+      "poster": "/legacy/assets/03a0368711f3d80e.jpg",
+      "standalone": false
+    },
+    "fkcmn7r": {
+      "title": "The Past - We Have Been Chosen by God",
+      "date": "Sep 8, 2024",
+      "poster": "/legacy/assets/03a0368711f3d80e.jpg",
+      "standalone": false
+    },
+    "qy3n25p": {
+      "title": "I Am The Resurrection & The Life - Story of Lazarus (Part 2)",
+      "date": "Aug 28, 2024",
+      "poster": "/legacy/assets/75cf698167f7e2ef.jpg",
+      "standalone": false
+    },
+    "7yzsv94": {
+      "title": "I Am The Resurrection & The Life - Story of Lazarus (Part 1)",
+      "date": "Aug 11, 2024",
+      "poster": "/legacy/assets/75cf698167f7e2ef.jpg",
+      "standalone": false
+    },
+    "6kqyk2m": {
+      "title": "Reaching out in Faith - The Woman Who Touched Jesus",
+      "date": "Aug 4, 2024",
+      "poster": "/legacy/assets/4f96a70e52acbc3e.jpg",
+      "standalone": false
+    },
+    "4x65zsq": {
+      "title": "Mount Horeb",
+      "date": "Mar 23, 2025",
+      "poster": "/legacy/assets/47febdf3c2c78134.jpg",
+      "standalone": false
+    },
+    "fsjvjhr": {
+      "title": "Mount Zion",
+      "date": "Mar 30, 2025",
+      "poster": "/legacy/assets/b63317d42f02a88c.jpg",
+      "standalone": false
+    },
+    "npsmmr2": {
+      "title": "Built For Eternity",
+      "date": "Aug 24, 2025",
+      "poster": "/legacy/assets/846016bdec8700eb.jpg",
+      "standalone": false
+    },
+    "s2pn8jm": {
+      "title": "Sunday Service from New Life Church!",
+      "date": "Aug 24, 2025",
+      "poster": "/legacy/assets/11a8bf3fae8f8df6.jpg",
+      "standalone": false
+    },
+    "fcnwbdb": {
+      "title": "Sowing For Eternity",
+      "date": "Aug 17, 2025",
+      "poster": "/legacy/assets/846016bdec8700eb.jpg",
+      "standalone": false
+    },
+    "hyc6kvw": {
+      "title": "You Are Not Alone: Parenting With The God Who Sees",
+      "date": "Aug 10, 2025",
+      "poster": "/legacy/assets/846016bdec8700eb.jpg",
+      "standalone": false
+    },
+    "fr8vsh8": {
+      "title": "The Rock Beneath the Storm",
+      "date": "Jun 1, 2025",
+      "poster": "/legacy/assets/bc48a1ec1a71ea48.jpg",
+      "standalone": false
+    },
+    "ksx8w5k": {
+      "title": "Repent and Believe the Gospel",
+      "date": "Jun 8, 2025",
+      "poster": "/legacy/assets/bc48a1ec1a71ea48.jpg",
+      "standalone": false
+    },
+    "c8fbbv6": {
+      "title": "Rooted in Christ",
+      "date": "Jun 15, 2025",
+      "poster": "/legacy/assets/846016bdec8700eb.jpg",
+      "standalone": false
+    },
+    "2s5kzfq": {
+      "title": "Love One Another",
+      "date": "Jun 29, 2025",
+      "poster": "/legacy/assets/bc48a1ec1a71ea48.jpg",
+      "standalone": false
+    },
+    "gts64x8": {
+      "title": "Contentment",
+      "date": "Aug 3, 2025",
+      "poster": "/legacy/assets/846016bdec8700eb.jpg",
+      "standalone": false
+    },
+    "hm22gmv": {
+      "title": "The Lamp and The Light",
+      "date": "Jul 20, 2025",
+      "poster": "/legacy/assets/846016bdec8700eb.jpg",
+      "standalone": false
+    }
   },
   "launchApproved": false
 }
