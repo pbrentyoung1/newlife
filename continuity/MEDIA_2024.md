@@ -29,6 +29,8 @@ Verified November 29, 2026 (America/Chicago) after Brent removed the duplicate n
 
 ## Integration work
 
+Follow [MEDIA_UPLOAD_STRATEGY.md](MEDIA_UPLOAD_STRATEGY.md) for transfer verification, deployment exclusions, rollback, and the later YouTube transition.
+
 1. Use `media-2024-manifest.json` as the verified import manifest. Keep large video/audio files outside Git.
 2. Stage one copy of each recording under the manifest’s `/recordings/2024/{id}/` directory; retain MP3 and artwork.
 3. Wire the six existing page IDs, add the other six archive pages, and include them in the sitemap/redirect inventory as appropriate. Confirm historical source slugs before claiming exact old-URL coverage for new pages.
