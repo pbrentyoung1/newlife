@@ -46,6 +46,10 @@ for(const p of pages.filter(p=>p.status===200&&p.route.startsWith('/media/')&&!p
 function player(id){
  const record=mediaRecords.find(r=>r.id===id);
  const entry=config.media[id];
+ if(entry?.youtubeId){
+  if(!/^[A-Za-z0-9_-]{11}$/.test(entry.youtubeId))throw new Error(`Invalid YouTube video ID for ${id}`);
+  return `<div class="continuity-player"><iframe src="https://www.youtube-nocookie.com/embed/${entry.youtubeId}" title="${esc(record?.title||'Sermon recording')} — ${esc(record?.date||'New Life Church')}" width="960" height="540" style="display:block;width:100%;height:auto;aspect-ratio:16/9;border:0" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe><p><a href="https://www.youtube.com/watch?v=${entry.youtubeId}">Watch on YouTube</a></p></div>`;
+ }
  if(entry?.src)return `<div class="continuity-player"><video controls playsinline preload="metadata" ${record?.poster?`poster="${esc(record.poster)}"`:''}><source src="${esc(entry.src)}" type="video/mp4">${entry.captions?`<track kind="captions" src="${esc(entry.captions)}" srclang="en" label="English">`:''}<p><a href="${esc(entry.src)}">Download recording</a></p></video></div>`;
  failures.push({kind:'media',id,reason:'Downloaded file has not yet been mapped and hosted'});
  return panel('Sermon recording','This recording is being restored to our archive. Please contact the church office for help.','mailto:office@newlifecrc.org','Contact the office');
@@ -64,7 +68,8 @@ for(const p of pages.filter(p=>p.status===200&&!p.route.includes('.'))){
   if(n.type===3)return null;
   if(n.type!==1)return n;
   const a=n.attributes;
-  if(['script','noscript','iframe','object','embed'].includes(n.name))return null;
+  if(n.name==='iframe')return Object.values(config.media).some(entry=>entry.youtubeId&&a.src===`https://www.youtube-nocookie.com/embed/${entry.youtubeId}`)?n:null;
+  if(['script','noscript','object','embed'].includes(n.name))return null;
   if(a.id==='sp-footer-extra')return null;
   const type=a['data-type'];
   if(type==='subsplash_media'){

@@ -48,3 +48,9 @@ Use Node satisfying package engines (bundled Node 24 works). `npm ci`, then `npm
 This temporary clone intentionally follows the old site's black/green layout instead of the redesign's design rules. Local video hosting is an explicit user-authorized exception to the redesign architecture's YouTube-first approach.
 
 Branch `continuity/current-site` is backed up on GitHub. No production deployment, DNS update, or Search Console move is complete yet. Prepared redirect rules still require a live Apache/LiteSpeed test; local mapping validation is not a server integration test.
+
+## YouTube connections — November 29
+
+Connected November 29 (`cfsgwz7` → `LMVcJWU3Ync`), November 22 (`m9sc7vq` → `ZT8mUERsq5Q`, The Letters), and November 15 (`vt2xtck` → `3NHKS9ZYFYE`, What Is Truth?) in the local build. Existing sermon URLs are preserved. Each has a responsive privacy-enhanced YouTube embed and direct watch link. YouTube IDs are validated; the build audit permits only the intended embed URL format. All 69 built pages pass audit and all three mappings were checked for embed/link presence and removal of restoration notices. November 29's embedded thumbnail/player rendered in browser; full playback on all three and hosted deployment remain to be verified. This update has not yet been uploaded to Hostinger.
+
+This implements YouTube provider selection described as pending in MEDIA_UPLOAD_STRATEGY.md; local MP4 remains the fallback provider for entries without a YouTube ID. Audio support remains pending.

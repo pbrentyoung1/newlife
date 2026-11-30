@@ -12,7 +12,10 @@ async function inspect(file){const html=await fs.readFile(file,'utf8');const dom
   if(!await exists(target))errors.push({file:path.relative(root,file),issue:'Missing local target',url:raw});
  }
  if(file!==path.join(root,'404.html')){const canonical=querySelector(dom,'link[rel="canonical"]')?.attributes.href;const route='/'+path.relative(root,file).replaceAll('\\','/').replace(/index\.html$/,'');if(canonical!==origin+route)errors.push({file,issue:'Invalid canonical',canonical,expected:origin+route});}
- if(/<iframe|<form\b|onload=|onclick=/i.test(html))errors.push({file,issue:'Unexpected legacy interaction'});
+ for(const frame of querySelectorAll(dom,'iframe')){
+  if(!/^https:\/\/www\.youtube-nocookie\.com\/embed\/[A-Za-z0-9_-]{11}$/.test(frame.attributes.src||'')||!frame.attributes.title)errors.push({file,issue:'Unexpected or inaccessible iframe'});
+ }
+ if(/<form\b|onload=|onclick=/i.test(html))errors.push({file,issue:'Unexpected legacy interaction'});
 }
 async function walk(dir){for(const entry of await fs.readdir(dir,{withFileTypes:true})){const p=path.join(dir,entry.name);if(entry.isDirectory())await walk(p);else if(p.endsWith('.html'))await inspect(p);}}
 await walk(root);

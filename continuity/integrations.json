@@ -12,6 +12,10 @@
     "/give": "https://new-life-spring.churchcenter.com/people/forms/1378820",
     "/i-m-new": "https://new-life-spring.churchcenter.com/people/forms/1378820"
   },
-  "media": {},
+  "media": {
+    "cfsgwz7": { "youtubeId": "LMVcJWU3Ync" },
+    "m9sc7vq": { "youtubeId": "ZT8mUERsq5Q" },
+    "vt2xtck": { "youtubeId": "3NHKS9ZYFYE" }
+  },
   "launchApproved": false
 }

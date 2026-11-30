@@ -1,18 +1,8 @@
 {
-  "generatedAt": "2026-11-30T02:06:28.573Z",
+  "generatedAt": "2026-11-30T03:45:53.654Z",
   "pageCount": 68,
   "mediaCount": 30,
   "issues": [
-    {
-      "kind": "media",
-      "id": "cfsgwz7",
-      "reason": "Downloaded file has not yet been mapped and hosted"
-    },
-    {
-      "kind": "media",
-      "id": "cfsgwz7",
-      "reason": "Downloaded file has not yet been mapped and hosted"
-    },
     {
       "kind": "image",
       "route": "/our-leaders",
@@ -29,31 +19,6 @@
     {
       "kind": "form",
       "route": "/preschool"
-    },
-    {
-      "kind": "media",
-      "id": "cfsgwz7",
-      "reason": "Downloaded file has not yet been mapped and hosted"
-    },
-    {
-      "kind": "media",
-      "id": "cfsgwz7",
-      "reason": "Downloaded file has not yet been mapped and hosted"
-    },
-    {
-      "kind": "media",
-      "id": "cfsgwz7",
-      "reason": "Downloaded file has not yet been mapped and hosted"
-    },
-    {
-      "kind": "media",
-      "id": "m9sc7vq",
-      "reason": "Downloaded file has not yet been mapped and hosted"
-    },
-    {
-      "kind": "media",
-      "id": "vt2xtck",
-      "reason": "Downloaded file has not yet been mapped and hosted"
     },
     {
       "kind": "media",
