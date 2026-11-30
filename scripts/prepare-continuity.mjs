@@ -2,6 +2,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import { parse, renderSync } from 'ultrahtml';
 import { querySelector, querySelectorAll } from 'ultrahtml/selector';
+import { refine } from './refine-continuity.mjs';
 
 const capture=path.resolve('../capture');
 const publicDir=path.resolve('continuity/public');
@@ -140,6 +141,7 @@ for(const p of pages.filter(p=>p.status===200&&!p.route.includes('.'))){
   if(unique.length)replace(n,`<div class="continuity-media-links">${unique.map(a=>renderSync(a)).join('')}</div>`);
  }
  for(const n of querySelectorAll(wrapper,'[data-source]'))delete n.attributes['data-source'];
+ refine({main,wrapper,route:normalize(p.route),media:mediaRecords,config,player});
  let headings=querySelectorAll(main,'h1');
  const responsiveHeadings=querySelectorAll(main,'[class]').filter(n=>/sp-hide-(mobile|tablet|desktop)/.test(n.attributes.class)).flatMap(n=>querySelectorAll(n,'h1'));
  if(headings[0]&&responsiveHeadings.includes(headings[0])){
@@ -150,9 +152,10 @@ for(const p of pages.filter(p=>p.status===200&&!p.route.includes('.'))){
  }
  if(!headings.length)main.children.unshift(...fragment(`<h1 class="continuity-page-title">${esc(title.split(' - ').slice(1).join(' - ')||title)}</h1>`));
  for(const h of headings.slice(1))h.name='h2';
- if(p.route==='/')main.attributes.class='continuity-home';
+ if(p.route==='/')main.attributes.class+=' continuity-home';
  const html=renderSync(wrapper);
- records.push({route:normalize(p.route),title,styles:[...new Set(originalStyles)],html});
+ const reviewTitle=title.replace('Chruch Planters','Church Planters').replace('Small Groups (Less than 20 groups)','Join a small group').replace('Small Groups (20+ groups)','Join a small group').replace('Youth 2','Youth ministry').replace(/^WATCH LIVE[-–:]?\s*/i,'');
+ records.push({route:normalize(p.route),title:reviewTitle,styles:[...new Set(originalStyles)],html});
 }
 const aliases={'/about/':'/who-we-are/','/connect/':'/contact/','/next-step/':'/church-membership/','/media-3/':'/message-archive/'};
 await fs.mkdir('continuity/src/data',{recursive:true});

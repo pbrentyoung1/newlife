@@ -2,7 +2,9 @@
 
 Updated November 29, 2026. Target launch December 2, before December 3 shutdown.
 
-Latest user direction: finish the web pages first; complete remaining forms last. Donna at office@newlifecrc.org is the requested recipient for all website forms. The anonymous-prayer-request choice remains unresolved and is deferred with the forms.
+Full page review completed locally: see [PAGE_REVIEW.md](PAGE_REVIEW.md) for all routes, fixes, checks, and remaining factual questions. Rebuilt shared navigation/footer, staff and council layouts, message cards, and contact/visitor pages. Fixed contrast, overlapping section shapes, responsive image grids, and template copy. Office hours confirmed Tuesday–Friday, 9 a.m.–2 p.m.; council roster/day remain provisional pending Brent's check.
+
+Latest user direction: Brent will create the contact forms manually. Form creation and configuration are user-owned; do not create or modify additional forms. Donna at office@newlifecrc.org remains the requested recipient. Connect the finished form URLs to the website when available. Existing forms are retained for Brent to reuse or replace.
 
 ## Completed
 
@@ -15,19 +17,19 @@ Latest user direction: finish the web pages first; complete remaining forms last
 - Created Planning Center Contact New Life form 1378820 with name/email and Message. Verified public form. Donna Molegraaf, matching office@newlifecrc.org, added to notification list as explicitly requested. No test submission sent.
 - Verified existing Church Center Giving page and Announcements page. Announcements currently has no published announcements.
 - Verified published Church Publishing Calendar (link-only, no upcoming events). Calendar and Giving links are wired into the clone. Verified YouTube live URL resolves to New Life Spring's Advent 2 service scheduled December 6, 2026 at 10 a.m. Central; actual playback is not tested.
-- Shared contact form now includes inquiry topics and serves the five identical contact, women, students, giving-inquiry, and visitor forms. Connect Card 1378821 has been created with its original questions; notification setup and public verification remain deferred, and it is not linked from the clone yet.
+- Shared contact form includes inquiry topics and initially replaced five identical source forms. The page review retains it on Contact, Women, and I'm New. Connect Card 1378821 has been created with its original questions; notification setup and public verification remain deferred, and it is not linked from the clone yet.
 - Corrected mobile hero, centered its actions, and retained an accessible H1 on pages whose original headings vary by breakpoint. Mobile menu and nested navigation respond to keyboard activation.
 - Reviewed all 68 pages at a 390px frame width. Found and corrected a source-layout edge case where an anchor preceding the youth page's first slide hid its content. The exact browser viewport override was ineffective, so responsive review uses a real same-origin iframe with a fixed CSS width.
-- Final responsive audit: 136 page/width combinations (all 68 pages at 320px and 390px) passed width, primary-heading presence, and broken-image checks. Evidence is recorded in `mobile-audit.json`. Desktop homepage and representative interior page visually inspected. This is not an exhaustive visual comparison of every page.
+- Latest responsive audit: 272 page/width combinations (all 68 pages at nominal 320, 390, 800, and 1280px) passed overflow, single H1, footer, empty-heading, accessible-link-name, and loaded-image checks. Evidence is recorded in `page-review-audit.json`; `mobile-audit.json` is the earlier baseline. Expanded phone and desktop navigation were also checked. Page-specific changes and visual-review scope are documented in `PAGE_REVIEW.md`.
 
 ## Remaining before launch
 
-- Reproduce remaining specialized forms from `form-inventory.json`; route notifications to Donna at office@newlifecrc.org. Keep prayer request responses within authorized staff access. Planning Center requires name/email, unlike the old optional-identity prayer form; resolve this difference explicitly.
+- User-owned: manually create/configure forms using `form-inventory.json` as a reference. Website work: connect the final URLs in `integrations.json` when available. Existing form 1378820 is currently linked on Contact, Women, and I'm New; form 1378821 is not linked. Giving uses direct office contact and Students now leads to Youth. Anonymous prayer request behavior is also left to Brent's form setup.
 - Configure/verify Church Publishing calendar and internal announcement visibility. Do not publish private announcements on the public clone.
 - Verify livestream destination and current content (staff, hours, ministries).
 - Inventory A:\Sermon Recordings after download completes; map videos to the 30 captured message IDs and additional archive records. Folder not present at last check. Do not import incomplete downloads.
 - Check storage/bandwidth against media size, upload recordings, verify native video seeking/range responses. No video files are currently mapped.
-- Review the one missing leader portrait (source asset returned 403); text remains intact. Remaining visual refinements can be reviewed in the local preview.
+- Confirm council roster/day and source title conflicts recorded in `PAGE_REVIEW.md`. The missing source portrait was in the removed duplicate mobile roster; the retained roster uses available local images.
 - Back up current Hostinger artifact; stage clone; validate actual HTTP status, HTTPS, redirects, forms, and playback.
 - Change `launchApproved` only for production release, regenerate, build, audit, and verify robots/canonical headers after upload. Current preview is deliberately noindex/disallowed.
 - Snapshot DNS; retain MX/TXT email records; configure both old-domain hostnames with valid TLS and redirects. Do not redirect unknown paths to homepage.

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T00:58:43.365Z",
+  "generatedAt": "2026-11-30T01:38:13.675Z",
   "pageCount": 68,
   "mediaCount": 30,
   "issues": [
@@ -29,6 +29,11 @@
     {
       "kind": "form",
       "route": "/preschool"
+    },
+    {
+      "kind": "media",
+      "id": "cfsgwz7",
+      "reason": "Downloaded file has not yet been mapped and hosted"
     },
     {
       "kind": "media",
