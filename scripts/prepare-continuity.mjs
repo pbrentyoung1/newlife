@@ -34,10 +34,10 @@ function panel(title,body,href,label='Learn more'){
 const mediaRecords=[];
 for(const p of pages.filter(p=>p.status===200&&p.route.startsWith('/media/')&&!p.route.startsWith('/media/series/'))){
  const ast=parse(await fs.readFile(path.join(capture,p.file),'utf8'));
- const title=text(querySelector(ast,'title')).split(' - ').slice(1).join(' - ')||p.route.split('/').at(-1).replaceAll('-',' ');
+ const main=querySelector(ast,'#sp-content');
+ const title=text(querySelector(main,'h1'))||text(querySelector(ast,'title')).split(' | ')[0]||p.route.split('/').at(-1).replaceAll('-',' ');
  const id=p.route.split('/')[2];
  const image=querySelector(ast,'meta[property="og:image"]')?.attributes.content;
- const main=querySelector(ast,'#sp-content');
  const date=text(main).match(/(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\s+\d{1,2},?\s+\d{4}/)?.[0]||null;
  mediaRecords.push({id,title,route:normalize(p.route),date,poster:local(image||''),...(config.media[id]||{})});
 }

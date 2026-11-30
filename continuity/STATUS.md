@@ -41,4 +41,4 @@ Use Node satisfying package engines (bundled Node 24 works). `npm ci`, then `npm
 
 This temporary clone intentionally follows the old site's black/green layout instead of the redesign's design rules. Local video hosting is an explicit user-authorized exception to the redesign architecture's YouTube-first approach.
 
-No production deployment, DNS update, Search Console move, or repository push is complete yet. Prepared redirect rules still require a live Apache/LiteSpeed test; local mapping validation is not a server integration test.
+Branch `continuity/current-site` is backed up on GitHub. No production deployment, DNS update, or Search Console move is complete yet. Prepared redirect rules still require a live Apache/LiteSpeed test; local mapping validation is not a server integration test.
