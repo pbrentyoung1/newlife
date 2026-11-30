@@ -9,11 +9,12 @@
   },
   {
     "id": "m9sc7vq",
-    "title": "WATCH LIVE- Sunday Service from New Life Church!",
+    "title": "The Letters",
     "route": "/media/m9sc7vq/watch-live-sunday-service-from-new-life-church/",
     "date": "Nov 22, 2026",
-    "poster": "/legacy/assets/9ccfbfcfd0318374.jpg",
-    "youtubeId": "ZT8mUERsq5Q"
+    "poster": "/sermon-artwork/the-letters.jpg",
+    "youtubeId": "ZT8mUERsq5Q",
+    "standalone": true
   },
   {
     "id": "vt2xtck",

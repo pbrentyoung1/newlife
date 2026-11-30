@@ -161,7 +161,8 @@ for(const p of pages.filter(p=>p.status===200&&!p.route.includes('.'))){
  if(p.route==='/')main.attributes.class+=' continuity-home';
  const html=renderSync(wrapper);
  const reviewTitle=title.replace('Chruch Planters','Church Planters').replace('Small Groups (Less than 20 groups)','Join a small group').replace('Small Groups (20+ groups)','Join a small group').replace('Youth 2','Youth ministry').replace(/^WATCH LIVE[-–:]?\s*/i,'');
- records.push({route:normalize(p.route),title:reviewTitle,styles:[...new Set(originalStyles)],html});
+ const titleOverride=config.media[p.route.split('/')[2]]?.title;
+ records.push({route:normalize(p.route),title:titleOverride?`${titleOverride} | New Life Church | Spring, TX`:reviewTitle,styles:[...new Set(originalStyles)],html});
 }
 const aliases={'/about/':'/who-we-are/','/connect/':'/contact/','/next-step/':'/church-membership/','/media-3/':'/message-archive/'};
 await fs.mkdir('continuity/src/data',{recursive:true});

@@ -123,7 +123,7 @@ export function refine({main,wrapper,route,media,config,player}){
  if(route==='/message-archive/')main.children=fragment(`${pageHeader('Message archive','Messages and worship services from New Life Church.')}<section class="review-section">${cards(media)}</section>`);
  if(route.startsWith('/media/series/')){
   const seriesHeadings=all(main,'h1,h2,h3');const title=clean(text(seriesHeadings[0])),subtitle=clean(text(seriesHeadings[1])),poster=one(main,'img')?.attributes.src;
-  const routes=new Set(all(main,'.continuity-media-links a').map(a=>a.attributes.href));
+  const routes=new Set(all(main,'.continuity-media-links a').map(a=>a.attributes.href).filter(route=>!media.some(r=>r.route===route&&r.standalone)));
   main.children=fragment(`${pageHeader(esc(title),esc(subtitle))}<section class="review-section">${poster?`<img class="series-poster" src="${poster}" alt="" loading="lazy">`:''}${cards(media.filter(r=>routes.has(r.route)))}<p class="review-link"><a href="/message-archive/">Browse all messages</a></p></section>`);
  }
  if(route.startsWith('/media/')&&!route.startsWith('/media/series/')){
