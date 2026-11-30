@@ -5,7 +5,7 @@ import { querySelector, querySelectorAll } from 'ultrahtml/selector';
 import { refine } from './refine-continuity.mjs';
 const {origin}=JSON.parse(await fs.readFile('continuity/site.json','utf8'));
 
-const capture=path.resolve('../capture');
+const capture=path.resolve('continuity/source-capture');
 const publicDir=path.resolve('continuity/public');
 const pages=JSON.parse(await fs.readFile(path.join(capture,'pages.json'),'utf8'));
 const assets=JSON.parse(await fs.readFile(path.join(capture,'assets.json'),'utf8'));

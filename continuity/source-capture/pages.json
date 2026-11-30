@@ -1,0 +1,447 @@
+[
+  {
+    "route": "/",
+    "url": "https://www.newlifecrc.org/",
+    "file": "pages/home.html",
+    "status": 200
+  },
+  {
+    "route": "/sitemap.xml",
+    "url": "https://www.newlifecrc.org/sitemap.xml",
+    "file": "pages/sitemap.xml.html",
+    "status": 200
+  },
+  {
+    "route": "/robots.txt",
+    "url": "https://www.newlifecrc.org/robots.txt",
+    "file": "pages/robots.txt.html",
+    "status": 200
+  },
+  {
+    "route": "/about",
+    "status": "error",
+    "error": "HTTP 404"
+  },
+  {
+    "route": "/who-we-are",
+    "url": "https://www.newlifecrc.org/who-we-are",
+    "file": "pages/who-we-are.html",
+    "status": 200
+  },
+  {
+    "route": "/our-leaders",
+    "url": "https://www.newlifecrc.org/our-leaders",
+    "file": "pages/our-leaders.html",
+    "status": 200
+  },
+  {
+    "route": "/our-team",
+    "url": "https://www.newlifecrc.org/our-team",
+    "file": "pages/our-team.html",
+    "status": 200
+  },
+  {
+    "route": "/our-partners",
+    "url": "https://www.newlifecrc.org/our-partners",
+    "file": "pages/our-partners.html",
+    "status": 200
+  },
+  {
+    "route": "/connect",
+    "status": "error",
+    "error": "HTTP 404"
+  },
+  {
+    "route": "/events",
+    "url": "https://www.newlifecrc.org/events",
+    "file": "pages/events.html",
+    "status": 200
+  },
+  {
+    "route": "/small-groups",
+    "url": "https://www.newlifecrc.org/small-groups",
+    "file": "pages/small-groups.html",
+    "status": 200
+  },
+  {
+    "route": "/children",
+    "url": "https://www.newlifecrc.org/children",
+    "file": "pages/children.html",
+    "status": 200
+  },
+  {
+    "route": "/youth",
+    "url": "https://www.newlifecrc.org/youth",
+    "file": "pages/youth.html",
+    "status": 200
+  },
+  {
+    "route": "/women",
+    "url": "https://www.newlifecrc.org/women",
+    "file": "pages/women.html",
+    "status": 200
+  },
+  {
+    "route": "/preschool",
+    "url": "https://www.newlifecrc.org/preschool",
+    "file": "pages/preschool.html",
+    "status": 200
+  },
+  {
+    "route": "/contact",
+    "url": "https://www.newlifecrc.org/contact",
+    "file": "pages/contact.html",
+    "status": 200
+  },
+  {
+    "route": "/next-step",
+    "status": "error",
+    "error": "HTTP 404"
+  },
+  {
+    "route": "/church-membership",
+    "url": "https://www.newlifecrc.org/church-membership",
+    "file": "pages/church-membership.html",
+    "status": 200
+  },
+  {
+    "route": "/media-3",
+    "status": "error",
+    "error": "HTTP 404"
+  },
+  {
+    "route": "/most-recent-sermon",
+    "url": "https://www.newlifecrc.org/most-recent-sermon",
+    "file": "pages/most-recent-sermon.html",
+    "status": 200
+  },
+  {
+    "route": "/message-archive",
+    "url": "https://www.newlifecrc.org/message-archive",
+    "file": "pages/message-archive.html",
+    "status": 200
+  },
+  {
+    "route": "/live-streaming",
+    "url": "https://www.newlifecrc.org/live-streaming",
+    "file": "pages/live-streaming.html",
+    "status": 200
+  },
+  {
+    "route": "/give",
+    "url": "https://www.newlifecrc.org/give",
+    "file": "pages/give.html",
+    "status": 200
+  },
+  {
+    "route": "/i-m-new",
+    "url": "https://www.newlifecrc.org/i-m-new",
+    "file": "pages/i-m-new.html",
+    "status": 200
+  },
+  {
+    "route": "/media/cfsgwz7/watch-live-sunday-service-from-new-life-church",
+    "url": "https://www.newlifecrc.org/media/cfsgwz7/watch-live-sunday-service-from-new-life-church",
+    "file": "pages/media__cfsgwz7__watch-live-sunday-service-from-new-life-church.html",
+    "status": 200
+  },
+  {
+    "route": "/media/m9sc7vq/watch-live-sunday-service-from-new-life-church",
+    "url": "https://www.newlifecrc.org/media/m9sc7vq/watch-live-sunday-service-from-new-life-church",
+    "file": "pages/media__m9sc7vq__watch-live-sunday-service-from-new-life-church.html",
+    "status": 200
+  },
+  {
+    "route": "/media/vt2xtck/watch-live-sunday-service-from-new-life-church",
+    "url": "https://www.newlifecrc.org/media/vt2xtck/watch-live-sunday-service-from-new-life-church",
+    "file": "pages/media__vt2xtck__watch-live-sunday-service-from-new-life-church.html",
+    "status": 200
+  },
+  {
+    "route": "/media/k8nbvfj/sunday-morning-service",
+    "url": "https://www.newlifecrc.org/media/k8nbvfj/sunday-morning-service",
+    "file": "pages/media__k8nbvfj__sunday-morning-service.html",
+    "status": 200
+  },
+  {
+    "route": "/media/dmdyz78/watch-live-sunday-service-from-new-life-church",
+    "url": "https://www.newlifecrc.org/media/dmdyz78/watch-live-sunday-service-from-new-life-church",
+    "file": "pages/media__dmdyz78__watch-live-sunday-service-from-new-life-church.html",
+    "status": 200
+  },
+  {
+    "route": "/media/mq8y38x/watch-live-sunday-service-from-new-life-church",
+    "url": "https://www.newlifecrc.org/media/mq8y38x/watch-live-sunday-service-from-new-life-church",
+    "file": "pages/media__mq8y38x__watch-live-sunday-service-from-new-life-church.html",
+    "status": 200
+  },
+  {
+    "route": "/media/tg6w24q/10-25-26-church-from-newlife",
+    "url": "https://www.newlifecrc.org/media/tg6w24q/10-25-26-church-from-newlife",
+    "file": "pages/media__tg6w24q__10-25-26-church-from-newlife.html",
+    "status": 200
+  },
+  {
+    "route": "/media/fjc2nbv/watch-live-sunday-service-from-new-life-church",
+    "url": "https://www.newlifecrc.org/media/fjc2nbv/watch-live-sunday-service-from-new-life-church",
+    "file": "pages/media__fjc2nbv__watch-live-sunday-service-from-new-life-church.html",
+    "status": 200
+  },
+  {
+    "route": "/media/mfj9hjr/watch-live-sunday-service-from-new-life-church",
+    "url": "https://www.newlifecrc.org/media/mfj9hjr/watch-live-sunday-service-from-new-life-church",
+    "file": "pages/media__mfj9hjr__watch-live-sunday-service-from-new-life-church.html",
+    "status": 200
+  },
+  {
+    "route": "/media/vbw84bd/watch-live-sunday-service-from-new-life-church",
+    "url": "https://www.newlifecrc.org/media/vbw84bd/watch-live-sunday-service-from-new-life-church",
+    "file": "pages/media__vbw84bd__watch-live-sunday-service-from-new-life-church.html",
+    "status": 200
+  },
+  {
+    "route": "/media/9k2y22x/watch-live-sunday-service-from-new-life-church",
+    "url": "https://www.newlifecrc.org/media/9k2y22x/watch-live-sunday-service-from-new-life-church",
+    "file": "pages/media__9k2y22x__watch-live-sunday-service-from-new-life-church.html",
+    "status": 200
+  },
+  {
+    "route": "/media/6tnffq5/watch-live-sunday-service-from-new-life-church",
+    "url": "https://www.newlifecrc.org/media/6tnffq5/watch-live-sunday-service-from-new-life-church",
+    "file": "pages/media__6tnffq5__watch-live-sunday-service-from-new-life-church.html",
+    "status": 200
+  },
+  {
+    "route": "/media/series/s9ww7ch/who-am-i-sermon-series-2024",
+    "url": "https://www.newlifecrc.org/media/series/s9ww7ch/who-am-i-sermon-series-2024",
+    "file": "pages/media__series__s9ww7ch__who-am-i-sermon-series-2024.html",
+    "status": 200
+  },
+  {
+    "route": "/media/series/vq55grx/one-on-one-with-jesus-sermon-series-2024",
+    "url": "https://www.newlifecrc.org/media/series/vq55grx/one-on-one-with-jesus-sermon-series-2024",
+    "file": "pages/media__series__vq55grx__one-on-one-with-jesus-sermon-series-2024.html",
+    "status": 200
+  },
+  {
+    "route": "/media/series/fwwsqkx/mountain-top-experiences-sermon-series-2025",
+    "url": "https://www.newlifecrc.org/media/series/fwwsqkx/mountain-top-experiences-sermon-series-2025",
+    "file": "pages/media__series__fwwsqkx__mountain-top-experiences-sermon-series-2025.html",
+    "status": 200
+  },
+  {
+    "route": "/media/series/fjr2hm9/series-built-to-last-how-to-live-the-victorious-christian-life",
+    "url": "https://www.newlifecrc.org/media/series/fjr2hm9/series-built-to-last-how-to-live-the-victorious-christian-life",
+    "file": "pages/media__series__fjr2hm9__series-built-to-last-how-to-live-the-victorious-christian-life.html",
+    "status": 200
+  },
+  {
+    "route": "/visit-us",
+    "url": "https://www.newlifecrc.org/visit-us",
+    "file": "pages/visit-us.html",
+    "status": 200
+  },
+  {
+    "route": "/connect-card",
+    "url": "https://www.newlifecrc.org/connect-card",
+    "file": "pages/connect-card.html",
+    "status": 200
+  },
+  {
+    "route": "/chruch-planters",
+    "url": "https://www.newlifecrc.org/chruch-planters",
+    "file": "pages/chruch-planters.html",
+    "status": 200
+  },
+  {
+    "route": "/our-denomination",
+    "url": "https://www.newlifecrc.org/our-denomination",
+    "file": "pages/our-denomination.html",
+    "status": 200
+  },
+  {
+    "route": "/youth-2",
+    "url": "https://www.newlifecrc.org/youth-2",
+    "file": "pages/youth-2.html",
+    "status": 200
+  },
+  {
+    "route": "/what-does-it-mean-to-be-a-christian",
+    "url": "https://www.newlifecrc.org/what-does-it-mean-to-be-a-christian",
+    "file": "pages/what-does-it-mean-to-be-a-christian.html",
+    "status": 200
+  },
+  {
+    "route": "/what-we-believe",
+    "url": "https://www.newlifecrc.org/what-we-believe",
+    "file": "pages/what-we-believe.html",
+    "status": 200
+  },
+  {
+    "route": "/students",
+    "url": "https://www.newlifecrc.org/students",
+    "file": "pages/students.html",
+    "status": 200
+  },
+  {
+    "route": "/discipleship",
+    "url": "https://www.newlifecrc.org/discipleship",
+    "file": "pages/discipleship.html",
+    "status": 200
+  },
+  {
+    "route": "/wondering-about-god",
+    "url": "https://www.newlifecrc.org/wondering-about-god",
+    "file": "pages/wondering-about-god.html",
+    "status": 200
+  },
+  {
+    "route": "/our-story-draft",
+    "status": "error",
+    "error": "HTTP 429"
+  },
+  {
+    "route": "/volunteer-signup",
+    "url": "https://www.newlifecrc.org/volunteer-signup",
+    "file": "pages/volunteer-signup.html",
+    "status": 200
+  },
+  {
+    "route": "/small-groups-less-than-20-groups",
+    "url": "https://www.newlifecrc.org/small-groups-less-than-20-groups",
+    "file": "pages/small-groups-less-than-20-groups.html",
+    "status": 200
+  },
+  {
+    "route": "/small-groups-20-groups",
+    "url": "https://www.newlifecrc.org/small-groups-20-groups",
+    "file": "pages/small-groups-20-groups.html",
+    "status": 200
+  },
+  {
+    "route": "/prayer-request",
+    "url": "https://www.newlifecrc.org/prayer-request",
+    "file": "pages/prayer-request.html",
+    "status": 200
+  },
+  {
+    "route": "/event-signup",
+    "url": "https://www.newlifecrc.org/event-signup",
+    "file": "pages/event-signup.html",
+    "status": 200
+  },
+  {
+    "route": "/bible-reading-group-signup",
+    "url": "https://www.newlifecrc.org/bible-reading-group-signup",
+    "file": "pages/bible-reading-group-signup.html",
+    "status": 200
+  },
+  {
+    "route": "/media/y6t7bfy/the-future-we-have-been-chosen-by-god",
+    "url": "https://www.newlifecrc.org/media/y6t7bfy/the-future-we-have-been-chosen-by-god",
+    "file": "pages/media__y6t7bfy__the-future-we-have-been-chosen-by-god.html",
+    "status": 200
+  },
+  {
+    "route": "/media/r87dtz6/the-present-we-have-been-chosen-by-god",
+    "url": "https://www.newlifecrc.org/media/r87dtz6/the-present-we-have-been-chosen-by-god",
+    "file": "pages/media__r87dtz6__the-present-we-have-been-chosen-by-god.html",
+    "status": 200
+  },
+  {
+    "route": "/media/fkcmn7r/the-past-we-have-been-chosen-by-god",
+    "url": "https://www.newlifecrc.org/media/fkcmn7r/the-past-we-have-been-chosen-by-god",
+    "file": "pages/media__fkcmn7r__the-past-we-have-been-chosen-by-god.html",
+    "status": 200
+  },
+  {
+    "route": "/media/qy3n25p/i-am-the-resurrection-the-life-story-of-lazarus-part-2",
+    "url": "https://www.newlifecrc.org/media/qy3n25p/i-am-the-resurrection-the-life-story-of-lazarus-part-2",
+    "file": "pages/media__qy3n25p__i-am-the-resurrection-the-life-story-of-lazarus-part-2.html",
+    "status": 200
+  },
+  {
+    "route": "/media/7yzsv94/i-am-the-resurrection-the-life-story-of-lazarus-part-1",
+    "url": "https://www.newlifecrc.org/media/7yzsv94/i-am-the-resurrection-the-life-story-of-lazarus-part-1",
+    "file": "pages/media__7yzsv94__i-am-the-resurrection-the-life-story-of-lazarus-part-1.html",
+    "status": 200
+  },
+  {
+    "route": "/media/6kqyk2m/reaching-out-in-faith-the-woman-who-touched-jesus",
+    "url": "https://www.newlifecrc.org/media/6kqyk2m/reaching-out-in-faith-the-woman-who-touched-jesus",
+    "file": "pages/media__6kqyk2m__reaching-out-in-faith-the-woman-who-touched-jesus.html",
+    "status": 200
+  },
+  {
+    "route": "/media/4x65zsq/mount-horeb",
+    "url": "https://www.newlifecrc.org/media/4x65zsq/mount-horeb",
+    "file": "pages/media__4x65zsq__mount-horeb.html",
+    "status": 200
+  },
+  {
+    "route": "/media/fsjvjhr/mount-zion",
+    "url": "https://www.newlifecrc.org/media/fsjvjhr/mount-zion",
+    "file": "pages/media__fsjvjhr__mount-zion.html",
+    "status": 200
+  },
+  {
+    "route": "/media/npsmmr2/built-for-eternity",
+    "url": "https://www.newlifecrc.org/media/npsmmr2/built-for-eternity",
+    "file": "pages/media__npsmmr2__built-for-eternity.html",
+    "status": 200
+  },
+  {
+    "route": "/media/s2pn8jm/sunday-service-from-new-life-church",
+    "url": "https://www.newlifecrc.org/media/s2pn8jm/sunday-service-from-new-life-church",
+    "file": "pages/media__s2pn8jm__sunday-service-from-new-life-church.html",
+    "status": 200
+  },
+  {
+    "route": "/media/fcnwbdb/sowing-for-eternity",
+    "url": "https://www.newlifecrc.org/media/fcnwbdb/sowing-for-eternity",
+    "file": "pages/media__fcnwbdb__sowing-for-eternity.html",
+    "status": 200
+  },
+  {
+    "route": "/media/hyc6kvw/you-are-not-alone-parenting-with-the-god-who-sees",
+    "url": "https://www.newlifecrc.org/media/hyc6kvw/you-are-not-alone-parenting-with-the-god-who-sees",
+    "file": "pages/media__hyc6kvw__you-are-not-alone-parenting-with-the-god-who-sees.html",
+    "status": 200
+  },
+  {
+    "route": "/media/fr8vsh8/the-rock-beneath-the-storm",
+    "url": "https://www.newlifecrc.org/media/fr8vsh8/the-rock-beneath-the-storm",
+    "file": "pages/media__fr8vsh8__the-rock-beneath-the-storm.html",
+    "status": 200
+  },
+  {
+    "route": "/media/ksx8w5k/repent-and-believe-the-gospel",
+    "url": "https://www.newlifecrc.org/media/ksx8w5k/repent-and-believe-the-gospel",
+    "file": "pages/media__ksx8w5k__repent-and-believe-the-gospel.html",
+    "status": 200
+  },
+  {
+    "route": "/media/c8fbbv6/rooted-in-christ",
+    "url": "https://www.newlifecrc.org/media/c8fbbv6/rooted-in-christ",
+    "file": "pages/media__c8fbbv6__rooted-in-christ.html",
+    "status": 200
+  },
+  {
+    "route": "/media/2s5kzfq/love-one-another",
+    "url": "https://www.newlifecrc.org/media/2s5kzfq/love-one-another",
+    "file": "pages/media__2s5kzfq__love-one-another.html",
+    "status": 200
+  },
+  {
+    "route": "/media/gts64x8/contentment",
+    "url": "https://www.newlifecrc.org/media/gts64x8/contentment",
+    "file": "pages/media__gts64x8__contentment.html",
+    "status": 200
+  },
+  {
+    "route": "/media/hm22gmv/the-lamp-and-the-light",
+    "url": "https://www.newlifecrc.org/media/hm22gmv/the-lamp-and-the-light",
+    "file": "pages/media__hm22gmv__the-lamp-and-the-light.html",
+    "status": 200
+  }
+]

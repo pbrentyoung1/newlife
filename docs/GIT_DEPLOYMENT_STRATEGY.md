@@ -14,7 +14,7 @@ Effective November 29, 2026. One repository: `pbrentyoung1/newlife`.
 - Clone: `C:/Users/pbren/Downloads/branding guides/newlife-continuity/site`
 - Redesign: `C:/Users/pbren/Downloads/branding guides/newlife-continuity/redesign`
 
-These are separate working folders sharing Git history. Use `git worktree list` and `git status -sb` before editing/building. Each has its own dependency installation and output; never reuse the other folder's build directory. The clone's sibling `capture/` directory is its raw preservation source and must remain backed up outside Git.
+These are separate working folders sharing Git history. Use `git worktree list` and `git status -sb` before editing/building. Each has its own dependency installation and output; never reuse the other folder's build directory. As of November 30, the preserved public-site source is tracked at `continuity/source-capture/`; a fresh checkout no longer needs the original sibling capture folder. Never publish that source directory; deploy only `dist-continuity/`.
 
 `main` was verified at `02849c0` before this strategy change. Existing `codex/sermon-library-staging` and `codex/staging-sermon-admin` branches contain independent staging work and remain intact. Do not merge them blindly or assume they are production-ready.
 

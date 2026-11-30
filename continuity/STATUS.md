@@ -55,3 +55,7 @@ Connected November 29 (`cfsgwz7` → `LMVcJWU3Ync`), November 22 (`m9sc7vq` → 
 
 This implements YouTube provider selection described as pending in MEDIA_UPLOAD_STRATEGY.md; local MP4 remains the fallback provider for entries without a YouTube ID. Audio support remains pending.
 `nNovember 22 correction: The Letters is explicitly standalone, excluded from series listings, and uses its original YouTube thumbnail (ZT8mUERsq5Q) stored locally at /sermon-artwork/the-letters.jpg. Homepage/archive titles and artwork and page title updated; existing sermon URL preserved. Prepared locally; requires updated Hostinger upload.
+
+## November 30 handoff
+
+Brent will upload recordings from his work computer. Read ../docs/HANDOFF.md for fresh-computer setup, actual deployment status, upload mappings, and remaining launch tasks. The preserved public source now lives in source-capture/ and is tracked in Git; builds no longer depend on the original sibling capture folder. Recordings, credentials, browser sessions, and build ZIPs are not transferred through Git.
