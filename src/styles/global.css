@@ -207,6 +207,8 @@ h3 { font-size: clamp(1.35rem, 2vw, 1.75rem); }
   text-decoration: none;
 }
 
+.wordmark-logo { display: block; max-width: 100%; height: auto; }
+
 .wordmark small {
   display: block;
   margin-top: 0.35rem;
