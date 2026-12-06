@@ -490,6 +490,7 @@ h3 { font-size: clamp(1.35rem, 2vw, 1.75rem); }
   margin-bottom: clamp(2.5rem, 5vw, 4rem);
 }
 
+.section-heading--single { grid-template-columns: minmax(0, 1fr); }
 .section-heading .lead { max-width: 44rem; }
 .three-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
 .two-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
