@@ -122,7 +122,7 @@ export function refine({main,wrapper,route,media,config,player}){
   if (director !== -1) {
    profiles[director] = {
     name: 'Kourtney Phillips',
-    parts: ["Children's Director"],
+    parts: ["Children's Director", "<p>Kourtney joined the New Life staff in fall 2026. She leads Children’s Ministry, where kids can get to know Jesus, ask questions, and grow in faith together. If you’re planning your first Sunday with us or wondering what to expect, Kourtney would love to hear from you.</p>"],
     contact: 'mailto:kourtney.phillips@newlifecrc.org',
    };
   }
