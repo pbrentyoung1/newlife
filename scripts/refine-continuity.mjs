@@ -127,6 +127,12 @@ export function refine({main,wrapper,route,media,config,player}){
     contact: 'mailto:kourtney.phillips@newlifecrc.org',
    });
   }
+  profiles.splice(2, 0, {
+   name: "Brent Young",
+   image: "/branding/brent-young.webp",
+   parts: ["Creative &amp; Communications Director", "<p>Brent brings more than 20 years of experience in design, communications, and creative leadership to New Life. He tells the church’s story through words, images, and video, helping people get to know New Life before they walk through the doors. He also helps families find ways to connect and get involved.</p>"],
+   contact: "mailto:brent.young@newlifecrc.org",
+  });
   const cards = profiles.map(p => {
    const image = p.image
     ? `<img src="${p.image}" alt="${esc(p.name)}" loading="lazy">`
