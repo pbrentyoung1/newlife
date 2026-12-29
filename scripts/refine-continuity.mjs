@@ -118,7 +118,22 @@ export function refine({main,wrapper,route,media,config,player}){
    else if(current&&['heading','text'].includes(type)&&value)current.parts.push(inner(one(block,'.sp-block-content')));
    else if(current&&type==='button')current.contact=one(block,'a')?.attributes.href;
   }
-  main.children=fragment(`${pageHeader('Our team','Meet the pastors and staff serving New Life.')}<section class="review-section profile-grid">${profiles.map(p=>`<article class="profile-card"><img src="${p.image}" alt="${esc(p.name)}" loading="lazy"><div><h2>${p.name}</h2><div class="profile-role">${p.parts[0]||''}</div><div class="profile-bio">${p.parts.slice(1).join('')}</div>${p.contact?action(p.contact,'Contact '+p.name.split(' ')[0]):''}</div></article>`).join('')}</section>`);
+  const director = profiles.findIndex(profile => profile.name === 'Marisa Cedano');
+  if (director !== -1) {
+   profiles[director] = {
+    name: 'Kourtney Phillips',
+    parts: ["Children's Director"],
+    contact: 'mailto:kourtney.phillips@newlifecrc.org',
+   };
+  }
+  const cards = profiles.map(p => {
+   const image = p.image ? `<img src="${p.image}" alt="${esc(p.name)}" loading="lazy">` : '';
+   const bio = p.parts.length > 1 ? `<div class="profile-bio">${p.parts.slice(1).join('')}</div>` : '';
+   const contact = p.contact ? action(p.contact, 'Contact ' + p.name.split(' ')[0]) : '';
+   const layout = p.image ? '' : ' style="grid-column: 1 / -1"';
+   return `<article class="profile-card">${image}<div${layout}><h2>${p.name}</h2><div class="profile-role">${p.parts[0] || ''}</div>${bio}${contact}</div></article>`;
+  }).join('');
+  main.children=fragment(`${pageHeader('Our team','Meet the pastors and staff serving New Life.')}<section class="review-section profile-grid">${cards}</section>`);
  }
  if(route==='/message-archive/')main.children=fragment(`${pageHeader('Message archive','Messages and worship services from New Life Church.')}<section class="review-section">${cards(media)}</section>`);
  if(route.startsWith('/media/series/')){
