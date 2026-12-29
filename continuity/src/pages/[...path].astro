@@ -1,5 +1,6 @@
 ---
 import pages from '../data/pages.json';
+import GoogleTagManager from '../components/GoogleTagManager.astro';
 import integrations from '../../integrations.json';
 import fonts from '../../fonts.json';
 import site from '../../site.json';
@@ -12,6 +13,7 @@ const {page}=Astro.props;
 <html lang="en">
   <head>
     <meta charset="utf-8" />
+    <GoogleTagManager />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{page.title}</title>
     <meta name="description" content={page.route==='/'?'New Life Church in Spring, Texas. Join us for Sunday worship at 10 a.m., explore our ministries, and watch recent messages.':page.title} />
