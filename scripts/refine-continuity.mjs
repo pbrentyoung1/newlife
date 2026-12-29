@@ -120,11 +120,12 @@ export function refine({main,wrapper,route,media,config,player}){
   }
   const director = profiles.findIndex(profile => profile.name === 'Marisa Cedano');
   if (director !== -1) {
-   profiles[director] = {
+   profiles.splice(director, 1);
+   profiles.splice(2, 0, {
     name: 'Kourtney Phillips',
     parts: ["Children's Director", "<p>Kourtney joined the New Life staff in fall 2026. She leads Children’s Ministry, where kids can get to know Jesus, ask questions, and grow in faith together. If you’re planning your first Sunday with us or wondering what to expect, Kourtney would love to hear from you.</p>"],
     contact: 'mailto:kourtney.phillips@newlifecrc.org',
-   };
+   });
   }
   const cards = profiles.map(p => {
    const image = p.image ? `<img src="${p.image}" alt="${esc(p.name)}" loading="lazy">` : '';
