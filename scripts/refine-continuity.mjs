@@ -128,11 +128,12 @@ export function refine({main,wrapper,route,media,config,player}){
    });
   }
   const cards = profiles.map(p => {
-   const image = p.image ? `<img src="${p.image}" alt="${esc(p.name)}" loading="lazy">` : '';
+   const image = p.image
+    ? `<img src="${p.image}" alt="${esc(p.name)}" loading="lazy">`
+    : `<img src="/branding/image-coming-soon.png" alt="Image coming soon" loading="lazy">`;
    const bio = p.parts.length > 1 ? `<div class="profile-bio">${p.parts.slice(1).join('')}</div>` : '';
    const contact = p.contact ? action(p.contact, 'Contact ' + p.name.split(' ')[0]) : '';
-   const layout = p.image ? '' : ' style="grid-column: 1 / -1"';
-   return `<article class="profile-card">${image}<div${layout}><h2>${p.name}</h2><div class="profile-role">${p.parts[0] || ''}</div>${bio}${contact}</div></article>`;
+   return `<article class="profile-card">${image}<div><h2>${p.name}</h2><div class="profile-role">${p.parts[0] || ''}</div>${bio}${contact}</div></article>`;
   }).join('');
   main.children=fragment(`${pageHeader('Our team','Meet the pastors and staff serving New Life.')}<section class="review-section profile-grid">${cards}</section>`);
  }
