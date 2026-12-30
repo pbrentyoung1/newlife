@@ -14,6 +14,7 @@ const {page}=Astro.props;
   <head>
     <meta charset="utf-8" />
     <GoogleTagManager />
+    {page.route === '/i-m-new/' && <script is:inline defer src="https://js.churchcenter.com/modal/v1"></script>}
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{page.title}</title>
     <meta name="description" content={page.route==='/'?'New Life Church in Spring, Texas. Join us for Sunday worship at 10 a.m., explore our ministries, and watch recent messages.':page.title} />
